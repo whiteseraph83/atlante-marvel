@@ -1,0 +1,450 @@
+{
+"spider-man": {
+"pagina": "Peter Parker (Earth-199999)",
+"titolo": "Captain America: Civil War"
+},
+"vulture": {
+"pagina": "Adrian Toomes (Earth-199999)",
+"titolo": "Spider-Man: Homecoming"
+},
+"mysterio": {
+"pagina": "Quentin Beck (Earth-199999)",
+"titolo": "Spider-Man: Far From Home"
+},
+"shocker": {
+"pagina": "Herman Schultz (Earth-199999)",
+"titolo": "Spider-Man: Homecoming"
+},
+"iron-man": {
+"pagina": "Anthony Stark (Earth-199999)",
+"titolo": "Iron Man"
+},
+"pepper-potts": {
+"pagina": "Virginia Potts (Earth-199999)",
+"titolo": "Iron Man"
+},
+"war-machine": {
+"pagina": "James Rhodes (Earth-199999)",
+"titolo": "Iron Man"
+},
+"iron-monger": {
+"pagina": "Obadiah Stane (Earth-199999)",
+"titolo": "Iron Man"
+},
+"captain-america": {
+"pagina": "Steven Rogers (Earth-199999)",
+"titolo": "The Avengers"
+},
+"winter-soldier": {
+"pagina": "James Buchanan Barnes (Earth-199999)",
+"titolo": "Captain America: The First Avenger"
+},
+"falcon": {
+"pagina": "Samuel Wilson (Earth-199999)",
+"titolo": "Captain America: The Winter Soldier"
+},
+"peggy-carter": {
+"pagina": "Margaret Carter (Earth-199999)",
+"titolo": "Captain America: The First Avenger"
+},
+"sharon-carter": {
+"pagina": "Sharon Carter (Earth-199999)",
+"titolo": "Captain America: The Winter Soldier"
+},
+"baron-zemo": {
+"pagina": "Helmut Zemo (Earth-199999)",
+"titolo": "Captain America: Civil War"
+},
+"arnim-zola": {
+"pagina": "Arnim Zola (Earth-199999)",
+"titolo": "Captain America: The First Avenger"
+},
+"crossbones": {
+"pagina": "Brock Rumlow (Earth-199999)",
+"titolo": "Captain America: The Winter Soldier"
+},
+"thor": {
+"pagina": "Thor Odinson (Earth-199999)",
+"titolo": "Thor"
+},
+"loki": {
+"pagina": "Loki Laufeyson (Earth-199999)",
+"titolo": "Thor"
+},
+"odin": {
+"pagina": "Odin Borson (Earth-199999)",
+"titolo": "Thor"
+},
+"fenris": {
+"pagina": "Fenris Wolf (Earth-199999)",
+"titolo": "Thor: Ragnarok"
+},
+"jane-foster": {
+"pagina": "Jane Foster (Earth-199999)",
+"titolo": "Thor"
+},
+"sif": {
+"pagina": "Sif (Earth-199999)",
+"titolo": "Thor"
+},
+"valkyrie": {
+"pagina": "Brunnhilde (Earth-199999)",
+"titolo": "Thor: Ragnarok"
+},
+"heimdall": {
+"pagina": "Heimdall (Earth-199999)",
+"titolo": "Thor"
+},
+"executioner": {
+"pagina": "Skurge (Earth-199999)",
+"titolo": "Thor: Ragnarok"
+},
+"surtur": {
+"pagina": "Surtur (Earth-199999)",
+"titolo": "Thor: Ragnarok"
+},
+"malekith": {
+"pagina": "Malekith (Earth-199999)",
+"titolo": "Thor: The Dark World"
+},
+"gorr": {
+"pagina": "Gorr (Earth-199999)",
+"titolo": "Thor: Love and Thunder"
+},
+"hercules": {
+"pagina": "Hercules Panhellenios (Earth-199999)",
+"titolo": "Thor: Love and Thunder"
+},
+"hulk": {
+"pagina": "Bruce Banner (Earth-199999)",
+"titolo": "The Incredible Hulk"
+},
+"she-hulk": {
+"pagina": "Jennifer Walters (Earth-199999)",
+"titolo": "She-Hulk: Attorney at Law"
+},
+"red-hulk": {
+"pagina": "Thaddeus Ross (Earth-199999)",
+"titolo": "The Incredible Hulk"
+},
+"betty-ross": {
+"pagina": "Elizabeth Ross (Earth-199999)",
+"titolo": "The Incredible Hulk"
+},
+"abomination": {
+"pagina": "Emil Blonsky (Earth-199999)",
+"titolo": "The Incredible Hulk"
+},
+"leader": {
+"pagina": "Samuel Sterns (Earth-199999)",
+"titolo": "The Incredible Hulk"
+},
+"skaar": {
+"pagina": "Skaar (Earth-199999)",
+"titolo": "She-Hulk: Attorney at Law"
+},
+"doc-samson": {
+"pagina": "Leonard Samson (Earth-199999)",
+"titolo": "The Incredible Hulk"
+},
+"yelena-belova": {
+"pagina": "Yelena Belova (Earth-199999)",
+"titolo": "Black Widow"
+},
+"hawkeye": {
+"pagina": "Clinton Barton (Earth-199999)",
+"titolo": "Thor"
+},
+"kate-bishop": {
+"pagina": "Katherine Bishop (Earth-199999)",
+"titolo": "The Marvels"
+},
+"mockingbird": {
+"pagina": "Barbara Morse (Earth-199999)",
+"titolo": "Agents of S.H.I.E.L.D."
+},
+"nick-fury": {
+"pagina": "Nicholas Fury (Earth-199999)",
+"titolo": "Iron Man"
+},
+"maria-hill": {
+"pagina": "Maria Hill (Earth-199999)",
+"titolo": "The Avengers"
+},
+"phil-coulson": {
+"pagina": "Phillip Coulson (Earth-199999)",
+"titolo": "Iron Man"
+},
+"ant-man": {
+"pagina": "Scott Lang (Earth-199999)",
+"titolo": "Ant-Man"
+},
+"hank-pym": {
+"pagina": "Henry Pym (Earth-199999)",
+"titolo": "Ant-Man"
+},
+"wasp": {
+"pagina": "Janet Van Dyne (Earth-199999)",
+"titolo": "Ant-Man"
+},
+"ultron": {
+"pagina": "Ultron (Earth-199999)",
+"titolo": "Avengers: Age of Ultron"
+},
+"vision": {
+"pagina": "Vision (Earth-199999)",
+"titolo": "Avengers: Age of Ultron"
+},
+"scarlet-witch": {
+"pagina": "Wanda Maximoff (Earth-199999)",
+"titolo": "Captain America: The Winter Soldier"
+},
+"quicksilver": {
+"pagina": "Pietro Maximoff (Earth-199999)",
+"titolo": "Captain America: The Winter Soldier"
+},
+"agatha-harkness": {
+"pagina": "Agatha Harkness (Earth-199999)",
+"titolo": "WandaVision"
+},
+"wonder-man": {
+"pagina": "Simon Williams (Earth-199999)",
+"titolo": "Wonder Man"
+},
+"captain-marvel": {
+"pagina": "Carol Danvers (Earth-199999)",
+"titolo": "Captain Marvel"
+},
+"captain-marvell": {
+"pagina": "Mar-Vell (Earth-199999)",
+"titolo": "Captain Marvel"
+},
+"monica-rambeau": {
+"pagina": "Monica Rambeau (Earth-199999)",
+"titolo": "Captain Marvel"
+},
+"ms-marvel": {
+"pagina": "Kamala Khan (Earth-199999)",
+"titolo": "The Marvels"
+},
+"black-panther": {
+"pagina": "T'Challa (Earth-199999)",
+"titolo": "Captain America: Civil War"
+},
+"shuri": {
+"pagina": "Shuri (Earth-199999)",
+"titolo": "Black Panther"
+},
+"okoye": {
+"pagina": "Okoye (Earth-199999)",
+"titolo": "Black Panther"
+},
+"killmonger": {
+"pagina": "N'Jadaka (Earth-199999)",
+"titolo": "Black Panther"
+},
+"klaw": {
+"pagina": "Ulysses Klaue (Earth-199999)",
+"titolo": "Avengers: Age of Ultron"
+},
+"mbaku": {
+"pagina": "M'Baku (Earth-199999)",
+"titolo": "Black Panther"
+},
+"doctor-strange": {
+"pagina": "Stephen Strange (Earth-199999)",
+"titolo": "Thor: Ragnarok"
+},
+"wong": {
+"pagina": "Wong (Earth-199999)",
+"titolo": "Avengers: Infinity War"
+},
+"clea": {
+"pagina": "Clea (Earth-199999)",
+"titolo": "Doctor Strange in the Multiverse of Madness"
+},
+"dormammu": {
+"pagina": "Dormammu (Earth-199999)",
+"titolo": "Doctor Strange"
+},
+"mordo": {
+"pagina": "Karl Mordo (Earth-199999)",
+"titolo": "Doctor Strange"
+},
+"mephisto": {
+"pagina": "Mephisto (Earth-199999)",
+"titolo": "Ironheart"
+},
+"ghost-rider": {
+"pagina": "Johnathon Blaze (Earth-199999)",
+"titolo": "Agents of S.H.I.E.L.D."
+},
+"robbie-reyes": {
+"pagina": "Roberto Reyes (Earth-199999)",
+"titolo": "Agents of S.H.I.E.L.D."
+},
+"blade": {
+"pagina": "Eric Brooks (Earth-199999)",
+"titolo": "Eternals"
+},
+"moon-knight": {
+"pagina": "Marc Spector (Earth-199999)",
+"titolo": "Moon Knight"
+},
+"daredevil": {
+"pagina": "Matthew Murdock (Earth-199999)",
+"titolo": "Spider-Man: No Way Home"
+},
+"elektra": {
+"pagina": "Elektra Natchios (Earth-199999)",
+"titolo": "Daredevil"
+},
+"kingpin": {
+"pagina": "Wilson Fisk (Earth-199999)",
+"titolo": "Hawkeye"
+},
+"echo": {
+"pagina": "Maya Lopez (Earth-199999)",
+"titolo": "Hawkeye"
+},
+"punisher": {
+"pagina": "Francis Castle (Earth-199999)",
+"titolo": "Spider-Man: Brand New Day"
+},
+"jigsaw": {
+"pagina": "William Russo (Earth-199999)",
+"titolo": "The Punisher"
+},
+"luke-cage": {
+"pagina": "Luke Cage (Earth-199999)",
+"titolo": "Daredevil: Born Again"
+},
+"iron-fist": {
+"pagina": "Daniel Rand (Earth-199999)",
+"titolo": "Luke Cage"
+},
+"jessica-jones": {
+"pagina": "Jessica Jones (Earth-199999)",
+"titolo": "Daredevil: Born Again"
+},
+"misty-knight": {
+"pagina": "Mercedes Knight (Earth-199999)",
+"titolo": "Luke Cage"
+},
+"colleen-wing": {
+"pagina": "Colleen Wing (Earth-199999)",
+"titolo": "Luke Cage"
+},
+"attuma": {
+"pagina": "Attuma (Earth-199999)",
+"titolo": "Black Panther: Wakanda Forever"
+},
+"black-bolt": {
+"pagina": "Blackagar Boltagon (Earth-199999)",
+"titolo": "Inhumans"
+},
+"medusa": {
+"pagina": "Medusalith Amaquelin (Earth-199999)",
+"titolo": "Inhumans"
+},
+"crystal": {
+"pagina": "Crystalia Amaquelin (Earth-199999)",
+"titolo": "Inhumans"
+},
+"maximus": {
+"pagina": "Maximus Boltagon (Earth-199999)",
+"titolo": "Inhumans"
+},
+"karnak": {
+"pagina": "Karnak Mander-Azur (Earth-199999)",
+"titolo": "Inhumans"
+},
+"gorgon": {
+"pagina": "Gorgon Petragon (Earth-199999)",
+"titolo": "Inhumans"
+},
+"lockjaw": {
+"pagina": "Lockjaw (Earth-199999)",
+"titolo": "Inhumans"
+},
+"quake": {
+"pagina": "Daisy Johnson (Earth-199999)",
+"titolo": "Agents of S.H.I.E.L.D."
+},
+"star-lord": {
+"pagina": "Peter Quill (Earth-199999)",
+"titolo": "Guardians of the Galaxy"
+},
+"gamora": {
+"pagina": "Gamora (Earth-199999)",
+"titolo": "Guardians of the Galaxy"
+},
+"rocket-raccoon": {
+"pagina": "Rocket Raccoon (Earth-199999)",
+"titolo": "Guardians of the Galaxy"
+},
+"groot": {
+"pagina": "Groot (Earth-199999)",
+"titolo": "Guardians of the Galaxy"
+},
+"mantis": {
+"pagina": "Mantis (Earth-199999)",
+"titolo": "Avengers: Infinity War"
+},
+"nebula": {
+"pagina": "Nebula (Earth-199999)",
+"titolo": "Guardians of the Galaxy"
+},
+"yondu": {
+"pagina": "Yondu Udonta (Earth-199999)",
+"titolo": "Guardians of the Galaxy"
+},
+"cosmo": {
+"pagina": "Cosmo (Earth-199999)",
+"titolo": "Guardians of the Galaxy"
+},
+"adam-warlock": {
+"pagina": "Adam Warlock (Earth-199999)",
+"titolo": "Guardians of the Galaxy Vol. 2"
+},
+"ronan": {
+"pagina": "Ronan (Earth-199999)",
+"titolo": "Guardians of the Galaxy"
+},
+"thanos": {
+"pagina": "Thanos (Earth-199999)",
+"titolo": "The Avengers"
+},
+"death": {
+"pagina": "Death (Earth-199999)",
+"titolo": "Agatha All Along"
+},
+"eternity": {
+"pagina": "Eternity (Earth-199999)",
+"titolo": "Guardians of the Galaxy Vol. 2"
+},
+"ego": {
+"pagina": "Ego (Earth-199999)",
+"titolo": "Guardians of the Galaxy Vol. 2"
+},
+"sentry": {
+"pagina": "Robert Reynolds (Earth-199999)",
+"titolo": "Thunderbolts*"
+},
+"absorbing-man": {
+"pagina": "Carl Creel (Earth-199999)",
+"titolo": "Agents of S.H.I.E.L.D."
+},
+"wiccan": {
+"pagina": "William Kaplan (Earth-199999)",
+"titolo": "Agatha All Along"
+},
+"speed": {
+"pagina": "Thomas Shepherd (Earth-199999)",
+"titolo": "Agatha All Along"
+},
+"hellcat": {
+"pagina": "Patricia Walker (Earth-199999)",
+"titolo": "Jessica Jones"
+}
+}

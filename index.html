@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atlante 616: personaggi Marvel e legami</title>
+<meta name="description" content="Guida non ufficiale ai personaggi Marvel: team, poteri, punteggi e legami.">
+<meta name="theme-color" content="#b80f22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c8102e'/%3E%3Cpath d='M7 24 16 7l9 17' stroke='%23ffc71f' stroke-width='3' fill='none'/%3E%3Ccircle cx='7' cy='24' r='4' fill='%23fff'/%3E%3Ccircle cx='25' cy='24' r='4' fill='%23fff'/%3E%3Ccircle cx='16' cy='8' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<a class="salta" href="#vista">Vai al contenuto</a>
+<header class="barra">
+  <a class="marchio" href="#/" aria-label="Atlante 616"><span>Atlante </span>616</a>
+  <nav aria-label="Sezioni"><a href="#/" data-tab="home">Personaggi</a><a href="#/confronto" data-tab="confronto">Confronto</a><a href="#/doomsday" data-tab="doomsday">Doomsday</a></nav>
+</header>
+<p class="solo-mcu" hidden>Vedi solo personaggi MCU <button data-tutti>Mostra tutti</button></p>
+<main id="vista" tabindex="-1"></main>
+<footer class="piede">
+  <p>Sito amatoriale, non affiliato a Marvel. Personaggi e marchi appartengono ai rispettivi proprietari. Testi, emblemi e grafica sono originali.</p>
+  <p>Dati: <a href="https://marvel.fandom.com/wiki/Marvel_Database">Marvel Database</a>, <a href="https://vsbattles.fandom.com/wiki/VS_Battles_Wiki">VS Battles Wiki</a>, statistiche <a href="https://www.superherodb.com/">Superhero Database</a> tramite <a href="https://github.com/akabab/superhero-api">superhero-api</a>. Musica: Yevhen Astafiev.</p>
+</footer>
+<div class="musica">
+  <label class="volume"><span class="sr">Volume della musica</span><input type="range" min="0" max="100" value="35"></label>
+  <button type="button" aria-pressed="false"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>Attiva musica</span></button>
+</div>
+<audio src="sottofondo.mp3" loop preload="none"></audio>
+<dialog id="popup" aria-labelledby="pt"></dialog>
+<script src="dati.js"></script><script src="loghi/elenco.js"></script><script src="avatar/elenco.js"></script><script src="app.js"></script>
+</body>
+</html>

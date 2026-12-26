@@ -1,0 +1,62 @@
+# Correzioni manuali alla ricerca automatica (mcu.py). Criterio: il personaggio appare in un film o in una serie dell'MCU, anche in una versione di un altro universo.
+# + id|pagina Marvel Database|titolo|nota     - id|motivo dell'esclusione
+- miles-morales|solo un accenno indiretto in Spider-Man: Homecoming
+- beta-ray-bill|solo una scultura in Thor: Ragnarok
+- ares|solo una scultura in Thor: Ragnarok
+- rick-jones|solo il nome in un documento
+- ajax|il Francis dell'MCU è un altro personaggio
++ venom|Edward Brock (Earth-688B)|Spider-Man: No Way Home|
++ green-goblin|Norman Osborn (Earth-TRN925)|Spider-Man: No Way Home|
++ doctor-octopus|Otto Octavius (Earth-TRN926)|Spider-Man: No Way Home|
++ electro|Maxwell Dillon (Earth-TRN929)|Spider-Man: No Way Home|
++ sandman|Flint Marko (Earth-96283)|Spider-Man: No Way Home|
++ lizard|Curtis Connors (Earth-TRN928)|Spider-Man: No Way Home|
++ mary-jane|Michelle Jones (Earth-199999)|Spider-Man: Homecoming|Nell'MCU il ruolo di MJ è di Michelle Jones-Watson.
++ mandarin|Xu Wenwu (Earth-199999)|Shang-Chi and the Legend of the Ten Rings|Nell'MCU si chiama Xu Wenwu.
++ red-skull|Johann Schmidt (Earth-199999)|Captain America: The First Avenger|
++ hela|Hela Odinsdottir (Earth-199999)|Thor: Ragnarok|
++ black-widow|Natalia Romanoff (Earth-199999)|Iron Man 2|
++ purple-man|Kevin Thompson (Earth-199999)|Jessica Jones|Nell'MCU è chiamato Kilgrave.
++ bullseye|Benjamin Poindexter (Earth-199999)|Daredevil|Nell'MCU si chiama Benjamin Poindexter.
++ shang-chi|Xu Shang-Chi (Earth-199999)|Shang-Chi and the Legend of the Ten Rings|
++ mister-fantastic|Reed Richards (Earth-828)|The Fantastic Four: First Steps|
++ invisible-woman|Susan Storm (Earth-828)|The Fantastic Four: First Steps|
++ human-torch|Jonathan Storm (Earth-828)|The Fantastic Four: First Steps|
++ thing|Benjamin Grimm (Earth-828)|The Fantastic Four: First Steps|
++ franklin-richards|Franklin Richards (Earth-828)|The Fantastic Four: First Steps|
++ doctor-doom|Victor von Doom (Earth-828)|Avengers: Doomsday|
++ silver-surfer|Shalla-Bal (Earth-828)|The Fantastic Four: First Steps|Nell'MCU Silver Surfer è Shalla-Bal, non Norrin Radd.
++ galactus|Galan (Earth-828)|The Fantastic Four: First Steps|
++ namor|K'uk'ulkan (Earth-199999)|Black Panther: Wakanda Forever|Nell'MCU è K'uk'ulkan, sovrano di Talokan.
++ drax|Drax (Earth-199999)|Guardians of the Galaxy|
++ phyla-vell|Phyla (Earth-199999)|Guardians of the Galaxy Vol. 3|Nell'MCU è una ragazzina di nome Phyla.
++ kang|Kang the Conqueror (Earth-8911)|Ant-Man and the Wasp: Quantumania|
++ taskmaster|Antonia Dreykov (Earth-199999)|Black Widow|Nell'MCU è Antonia Dreykov.
++ modok|Darren Cross (Earth-199999)|Ant-Man and the Wasp: Quantumania|Nell'MCU è Darren Cross.
++ america-chavez|America Chavez (Earth-TRN952)|Doctor Strange in the Multiverse of Madness|
++ professor-x|Charles Xavier (Earth-838)|Doctor Strange in the Multiverse of Madness|
++ magneto|Erik Lehnsherr (Earth-10005)|Avengers: Doomsday|
++ cyclops|Scott Summers (Earth-10005)|Avengers: Doomsday|
++ nightcrawler|Kurt Wagner (Earth-10005)|Avengers: Doomsday|
++ mystique|Raven Darkhölme (Earth-10005)|Avengers: Doomsday|
++ beast|Henry McCoy (Earth-TRN1225)|The Marvels|
++ storm|Ororo Munroe (Earth-TRN1503)|What If...?|
++ jean-grey|Jean Grey (Earth-199999)|Spider-Man: Brand New Day|
++ wolverine|James Howlett (Earth-TRN1400)|Deadpool & Wolverine|
++ deadpool|Wade Wilson (Earth-10005)|Deadpool & Wolverine|
++ colossus|Piotr Rasputin (Earth-10005)|Deadpool & Wolverine|
++ gambit|Remy LeBeau (Earth-TRN1401)|Deadpool & Wolverine|
++ x-23|Laura (Earth-17315)|Deadpool & Wolverine|
++ sabretooth|Victor Creed (Earth-41578)|Deadpool & Wolverine|
++ pyro|John Allerdyce (Earth-41578)|Deadpool & Wolverine|
++ cassandra-nova|Cassandra Nova Xavier (Earth-TRN872)|Deadpool & Wolverine|
++ psylocke|Elizabeth Braddock (Earth-TRN872)|Deadpool & Wolverine|
++ lady-deathstrike|Yuriko Oyama (Earth-TRN872)|Deadpool & Wolverine|
++ blob|Frederick Dukes (Earth-TRN872)|Deadpool & Wolverine|
++ toad|Mortimer Toynbee (Earth-TRN872)|Deadpool & Wolverine|
++ juggernaut|Cain Marko (Earth-TRN872)|Deadpool & Wolverine|
++ callisto|Callisto (Earth-TRN872)|Deadpool & Wolverine|
++ elsa-bloodstone|Elsa Bloodstone (Earth-199999)|Werewolf by Night|
++ man-thing|Theodore Sallis (Earth-199999)|Werewolf by Night|
++ watcher|Uatu (Earth-199999)|What If...?|
++ silk|Cindy Moon (Earth-199999)|Spider-Man: Homecoming|Nell'MCU è solo una compagna di scuola di Peter, senza poteri.

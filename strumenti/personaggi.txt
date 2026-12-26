@@ -1,0 +1,245 @@
+# id|nome|vero nome|pagina Marvel Database|descrizione originale|relazioni (n nemico, f famiglia, a alleato, l legame sentimentale)
+spider-man|Spider-Man|Peter Parker|Peter Parker (Earth-616)|Studente del Queens morso da un ragno radioattivo. Dopo la morte dello zio Ben usa i suoi poteri per proteggere New York, tra bollette, lavoro e una doppia vita difficile da reggere.|n:green-goblin,n:doctor-octopus,n:venom,l:mary-jane,l:black-cat,a:human-torch,a:miles-morales,n:kraven
+miles-morales|Miles Morales|Miles Morales|Miles Morales (Earth-1610)|Ragazzo di Brooklyn arrivato da un altro universo. Condivide con Peter il nome di Spider-Man, a cui aggiunge scariche bioelettriche e la capacità di rendersi invisibile.|a:spider-gwen,a:ms-marvel,a:spider-man
+spider-gwen|Ghost-Spider|Gwen Stacy|Gwendolyn Stacy (Earth-65)|In un universo parallelo è Gwen, e non Peter, a essere morsa dal ragno. Batterista e vigilante, viaggia spesso tra le realtà per aiutare altri eroi ragno.|a:spider-man,a:silk
+mary-jane|Mary Jane Watson|Mary Jane Watson|Mary Jane Watson (Earth-616)|Modella e attrice dal carattere brillante, è uno dei grandi amori di Peter Parker e tra le prime persone ad averne intuito il segreto.|a:black-cat
+black-cat|Gatta Nera|Felicia Hardy|Felicia Hardy (Earth-616)|Ladra acrobata capace di portare sfortuna a chi la ostacola. Si muove sul confine tra crimine ed eroismo, spesso al fianco di Spider-Man.|
+silk|Silk|Cindy Moon|Cindy Moon (Earth-616)|Morsa dallo stesso ragno di Peter Parker, ha passato anni chiusa in un rifugio. Ora recupera il tempo perduto con riflessi rapidissimi e ragnatele organiche.|a:spider-man
+spider-woman|Spider-Woman|Jessica Drew|Jessica Drew (Earth-616)|Cresciuta tra esperimenti e agenzie segrete, è una spia e investigatrice che emette scariche bioelettriche dalle mani.|a:captain-marvel,a:hawkeye
+scarlet-spider|Ragno Rosso|Kaine Parker|Kaine Parker (Earth-616)|Clone imperfetto di Peter Parker, segnato da un passato violento. Cerca riscatto a Houston seguendo regole più dure dell'originale.|f:spider-man
+venom|Venom|Eddie Brock|Edward Brock (Earth-616)|Giornalista caduto in disgrazia che si lega a un simbionte alieno. Nasce come nemico di Spider-Man e diventa col tempo un feroce protettore degli innocenti.|n:carnage,n:knull,a:toxin
+carnage|Carnage|Cletus Kasady|Cletus Kasady (Earth-616)|Assassino seriale unito alla progenie del simbionte di Venom. Vive per il caos e trasforma il proprio corpo in lame.|n:spider-man,n:toxin,a:shriek
+toxin|Toxin|Patrick Mulligan|Patrick Mulligan (Earth-616)|Poliziotto onesto diventato ospite di un simbionte nato da Carnage, che cerca di educare e tenere sotto controllo.|
+shriek|Shriek|Frances Barrison|Frances Barrison (Earth-616)|Criminale instabile che manipola il suono e amplifica i lati peggiori delle emozioni altrui. È la compagna di Carnage.|n:spider-man
+knull|Knull|Knull|Knull (Earth-616)|Divinità primordiale dell'oscurità e creatore dei simbionti. Considera la luce e la vita un'invasione del suo vuoto.|n:thor,n:silver-surfer
+green-goblin|Goblin|Norman Osborn|Norman Osborn (Earth-616)|Industriale geniale e spietato, reso folle da un siero sperimentale. Conosce l'identità di Spider-Man e colpisce chi gli è caro.|f:harry-osborn,a:doctor-octopus
+harry-osborn|Harry Osborn|Harold Osborn|Harold Osborn (Earth-616)|Migliore amico di Peter Parker e figlio di Norman. Il peso del padre lo ha spinto più volte a indossare la maschera di Goblin.|a:spider-man,a:mary-jane
+doctor-octopus|Dottor Octopus|Otto Octavius|Otto Octavius (Earth-616)|Fisico brillante fuso a quattro braccia meccaniche comandate dal pensiero. Per un periodo ha vissuto nel corpo di Spider-Man.|a:vulture
+vulture|Avvoltoio|Adrian Toomes|Adrian Toomes (Earth-616)|Anziano inventore che vola grazie a un'imbracatura elettromagnetica. Usa la propria esperienza per rapine e vendette.|n:spider-man
+electro|Electro|Max Dillon|Maxwell Dillon (Earth-616)|Operaio delle linee elettriche colpito da un fulmine e trasformato in una batteria vivente, con grande potere e poca autostima.|n:spider-man
+sandman|Uomo Sabbia|Flint Marko|William Baker (Earth-616)|Rapinatore il cui corpo si è fuso con la sabbia. Può cambiare forma, crescere e disperdersi, ma conserva una coscienza.|n:spider-man
+mysterio|Mysterio|Quentin Beck|Quentin Beck (Earth-616)|Ex tecnico di effetti speciali che trasforma ogni crimine in uno spettacolo, tra illusioni, gas e ologrammi.|n:spider-man,n:daredevil
+kraven|Kraven il cacciatore|Sergei Kravinoff|Sergei Kravinoff (Earth-616)|Cacciatore leggendario potenziato da pozioni della giungla. Vede in Spider-Man la preda più onorevole di tutte.|a:squirrel-girl
+lizard|Lizard|Curt Connors|Curtis Connors (Earth-616)|Scienziato che, tentando di rigenerare il braccio perduto, si trasforma in un rettile aggressivo.|n:spider-man
+rhino|Rhino|Aleksei Sytsevich|Aleksei Sytsevich (Earth-616)|Colosso chiuso in una corazza che imita la pelle di un rinoceronte. Carica prima e pensa dopo.|n:spider-man,n:hulk
+shocker|Shocker|Herman Schultz|Herman Schultz (Earth-616)|Scassinatore autodidatta che ha costruito guanti a vibrazione. Tra i criminali di New York è uno dei più pragmatici.|n:spider-man
+morbius|Morbius|Michael Morbius|Michael Morbius (Earth-616)|Biochimico malato che, cercando una cura, diventa uno pseudo-vampiro. Lotta ogni giorno contro la sete di sangue.|n:spider-man,a:blade
+morlun|Morlun|Morlun|Morlun (Earth-001)|Cacciatore quasi immortale che si nutre dell'energia dei totem animali e insegue i portatori del ragno in tutto il multiverso.|n:spider-man,n:silk
+prowler|Prowler|Hobie Brown|Hobart Brown (Earth-616)|Inventore che costruisce un costume da scassinatore, poi sceglie di stare dalla parte giusta.|a:spider-man
+iron-man|Iron Man|Tony Stark|Anthony Stark (Earth-616)|Inventore miliardario che costruisce un'armatura per salvarsi la vita e poi per rimediare ai danni delle proprie armi. Tra i fondatori degli Avengers.|a:war-machine,l:pepper-potts,n:mandarin,a:captain-america,n:iron-monger,n:doctor-doom
+pepper-potts|Pepper Potts|Virginia Potts|Virginia Potts (Earth-616)|Dirigente che manda avanti le aziende di Tony Stark. Con l'armatura Rescue scende in campo per proteggere le persone.|a:war-machine
+war-machine|War Machine|James Rhodes|James Rhodes (Earth-616)|Pilota militare e amico fidato di Tony Stark. La sua armatura punta tutto su potenza di fuoco e disciplina.|a:captain-marvel
+iron-monger|Iron Monger|Obadiah Stane|Obadiah Stane (Earth-616)|Industriale manipolatore che strappa a Tony Stark l'azienda e costruisce una corazza per distruggerlo.|
+mandarin|Mandarino|Gene Khan|Mandarin (Earth-616)|Conquistatore e maestro di arti marziali che ricava il suo potere da dieci anelli di origine aliena.|n:shang-chi
+captain-america|Captain America|Steve Rogers|Steven Rogers (Earth-616)|Ragazzo gracile reso atleta perfetto da un siero durante la Seconda guerra mondiale. Guida gli Avengers con lo scudo e con l'esempio.|a:winter-soldier,a:falcon,n:red-skull,n:baron-zemo,l:peggy-carter
+winter-soldier|Soldato d'Inverno|Bucky Barnes|James Buchanan Barnes (Earth-616)|Compagno di guerra di Captain America, creduto morto e trasformato in assassino. Ritrovata la memoria, cerca di espiare.|l:black-widow,a:falcon
+falcon|Falcon|Sam Wilson|Samuel Wilson (Earth-616)|Eroe alato di Harlem in contatto mentale con gli uccelli. Ha raccolto anche lo scudo di Captain America.|a:hawkeye
+peggy-carter|Peggy Carter|Margaret Carter|Margaret Carter (Earth-616)|Agente della Resistenza durante la guerra e legame profondo nella vita di Steve Rogers.|f:sharon-carter
+sharon-carter|Sharon Carter|Sharon Carter|Sharon Carter (Earth-616)|Agente dello S.H.I.E.L.D. esperta di infiltrazione e combattimento, compagna di molte missioni di Captain America.|l:captain-america,a:nick-fury
+red-skull|Teschio Rosso|Johann Shmidt|Johann Shmidt (Earth-616)|Gerarca fanatico plasmato dal nazismo e nemico storico di Captain America. Cerca il potere assoluto attraverso il Cubo Cosmico.|a:arnim-zola
+baron-zemo|Barone Zemo|Helmut Zemo|Helmut Zemo (Earth-616)|Aristocratico stratega che eredita dal padre l'odio per Captain America. Ha fondato i Thunderbolts come inganno.|a:moonstone
+arnim-zola|Arnim Zola|Arnim Zola|Arnim Zola (Earth-616)|Pioniere dell'ingegneria genetica che ha trasferito la mente in un corpo robotico con il volto sul torace.|n:captain-america
+crossbones|Crossbones|Brock Rumlow|Brock Rumlow (Earth-616)|Mercenario brutale al servizio del Teschio Rosso, addestrato in ogni tipo di combattimento.|a:red-skull,n:captain-america
+thor|Thor|Thor Odinson|Thor Odinson (Earth-616)|Dio nordico del tuono e principe di Asgard. L'esilio sulla Terra gli insegna l'umiltà necessaria a impugnare il suo martello.|f:loki,f:odin,l:jane-foster,l:sif,f:hela,a:beta-ray-bill,n:surtur,n:malekith,n:gorr,a:iron-man
+loki|Loki|Loki Laufeyson|Loki Laufeyson (Earth-616)|Figlio di un gigante di ghiaccio cresciuto alla corte di Odino. Dio dell'inganno, cambia schieramento quasi quanto cambia aspetto.|f:odin,a:enchantress,n:captain-america
+odin|Odino|Odin Borson|Odin Borson (Earth-616)|Padre degli dèi e a lungo sovrano di Asgard. Dispone di una forza magica immensa e di un carattere altrettanto difficile.|n:surtur,f:hela
+hela|Hela|Hela|Hela (Earth-616)|Signora dei regni dei morti nordici. Pretende le anime dovute e ne cerca sempre qualcuna in più.|a:fenris
+fenris|Fenris|Fenris|Fenris Wolf (Earth-616)|Lupo gigantesco della mitologia nordica, destinato secondo la profezia a combattere contro Odino.|n:odin,n:thor
+jane-foster|Jane Foster|Jane Foster|Jane Foster (Earth-616)|Medico che ha impugnato il martello di Thor mentre combatteva contro il cancro. In seguito è diventata una Valchiria.|a:valkyrie
+sif|Sif|Sif|Sif (Earth-616)|Guerriera asgardiana dalla volontà di ferro, tra le spade più temute dei Nove Regni.|a:beta-ray-bill
+valkyrie|Valchiria|Brunnhilde|Brunnhilde (Earth-616)|Guida delle Valchirie, accompagna i caduti nell'aldilà. Sulla Terra è stata una colonna dei Difensori.|a:hulk,a:doctor-strange,a:sif
+heimdall|Heimdall|Heimdall|Heimdall (Earth-616)|Guardiano del ponte dell'arcobaleno. I suoi sensi raggiungono ogni angolo dei Nove Regni.|a:thor,f:sif
+beta-ray-bill|Beta Ray Bill|Beta Ray Bill|Beta Ray Bill (Earth-616)|Campione alieno dei Korbiniti, il primo estraneo ad Asgard a dimostrarsi degno del potere di Thor.|
+enchantress|Incantatrice|Amora|Amora (Earth-616)|Maga asgardiana maestra di seduzione e illusioni, ossessionata da Thor e dal potere.|n:thor,a:executioner
+executioner|Esecutore|Skurge|Skurge (Earth-616)|Guerriero asgardiano armato di ascia, legato all'Incantatrice. È ricordato per un ultimo, solitario atto di eroismo.|n:thor
+surtur|Surtur|Surtur|Surtur (Earth-616)|Demone di fuoco signore di Muspelheim. Attende il giorno in cui brucerà Asgard con la sua spada.|
+malekith|Malekith|Malekith|Malekith (Earth-616)|Sovrano degli elfi oscuri, crudele e teatrale. Ha scatenato una guerra che ha coinvolto tutti i regni.|
+gorr|Gorr|Gorr|Gorr (Earth-616)|Abbandonato dalle divinità che pregava, impugna una lama vivente e giura di sterminare tutti gli dèi.|a:knull
+hercules|Ercole|Heracles|Hercules Panhellenios (Earth-616)|Figlio di Zeus e campione dell'Olimpo. Ama le feste, le lotte e raccontare entrambe esagerando.|a:thor,a:amadeus-cho,f:ares
+ares|Ares|Ares|Ares (Earth-616)|Dio greco della guerra. Ha cercato una vita tranquilla da falegname, prima di tornare a combattere.|a:green-goblin
+hulk|Hulk|Bruce Banner|Bruce Banner (Earth-616)|Scienziato colpito dai raggi gamma di una sua bomba. La rabbia libera un gigante la cui forza non ha un limite noto.|f:she-hulk,n:abomination,n:leader,l:betty-ross,n:red-hulk,a:rick-jones,f:skaar,n:wolverine,a:thing
+she-hulk|She-Hulk|Jennifer Walters|Jennifer Walters (Earth-616)|Avvocata che riceve una trasfusione dal cugino Bruce Banner. Difende i clienti in tribunale e il mondo fuori dall'aula.|a:hellcat,a:thing,a:captain-america
+red-hulk|Hulk Rosso|Thaddeus Ross|Thaddeus Ross (Earth-616)|Generale che ha inseguito Hulk per anni e finisce per diventare simile a lui, con in più un calore crescente.|f:betty-ross
+betty-ross|Betty Ross|Elizabeth Ross|Elizabeth Ross (Earth-616)|Figlia del generale Ross e grande amore di Banner. Gli esperimenti la trasformano in She-Hulk Rossa.|
+abomination|Abominio|Emil Blonsky|Emil Blonsky (Earth-616)|Spia che si espone volontariamente ai raggi gamma. Più forte di un Hulk calmo, resta intrappolato nella forma mostruosa.|n:she-hulk
+leader|Capo|Samuel Sterns|Samuel Sterns (Earth-616)|Inserviente a cui i raggi gamma hanno ampliato la mente invece dei muscoli. Trama contro Hulk da dietro le quinte.|
+skaar|Skaar|Skaar|Skaar (Earth-616)|Figlio di Hulk nato sul pianeta Sakaar. Guerriero abituato a sopravvivere prima ancora che a fidarsi.|
+rick-jones|Rick Jones|Rick Jones|Richard Jones (Earth-616)|Il ragazzo che Bruce Banner salvò dall'esplosione gamma. Da allora è stato spalla di mezzo mondo eroico.|a:captain-marvell,a:captain-america
+amadeus-cho|Amadeus Cho|Amadeus Cho|Amadeus Cho (Earth-616)|Tra le menti più brillanti del pianeta, legge la realtà come un'equazione. Ha assunto il potere di Hulk con il nome di Brawn.|a:hulk
+doc-samson|Doc Samson|Leonard Samson|Leonard Samson (Earth-616)|Psichiatra potenziato dai raggi gamma che cura le menti ferite, compresa quella di Bruce Banner.|a:hulk
+black-widow|Vedova Nera|Natasha Romanoff|Natalia Romanova (Earth-616)|Spia addestrata fin da bambina nella Stanza Rossa. Passata dalla parte degli eroi, resta la migliore quando serve discrezione.|a:hawkeye,a:nick-fury,l:daredevil,f:yelena-belova
+yelena-belova|Yelena Belova|Yelena Belova|Yelena Belova (Earth-616)|Seconda Vedova Nera uscita dalla Stanza Rossa. Prima rivale di Natasha, poi alleata con un'idea propria di giustizia.|
+hawkeye|Occhio di Falco|Clint Barton|Clinton Barton (Earth-616)|Cresciuto in un circo, è un arciere quasi infallibile. Senza superpoteri tiene il passo di dèi e supersoldati.|l:mockingbird,a:kate-bishop,a:captain-america
+kate-bishop|Kate Bishop|Kate Bishop|Katherine Bishop (Earth-616)|Arciera di talento e fondatrice morale dei Giovani Vendicatori. Condivide il nome di Occhio di Falco con Clint.|a:wiccan,a:america-chavez
+mockingbird|Mimo|Bobbi Morse|Barbara Morse (Earth-616)|Biologa e agente dello S.H.I.E.L.D., combatte con due bastoni e una prontezza da spia esperta.|a:nick-fury
+nick-fury|Nick Fury|Nicholas Fury|Nicholas Fury (Earth-616)|Veterano di guerra e storico direttore dello S.H.I.E.L.D. Ha sempre un piano di riserva e raramente lo confessa.|a:captain-america,a:maria-hill,a:phil-coulson
+maria-hill|Maria Hill|Maria Hill|Maria Hill (Earth-616)|Dirigente rigorosa dello S.H.I.E.L.D., disposta a scelte impopolari pur di mantenere il controllo.|
+phil-coulson|Phil Coulson|Phillip Coulson|Phillip Coulson (Earth-616)|Agente dello S.H.I.E.L.D. dal tono pacato e grande appassionato di supereroi.|a:deadpool
+ant-man|Ant-Man|Scott Lang|Scott Lang (Earth-616)|Ladro redento per amore della figlia. Usa le particelle Pym per rimpicciolirsi e comanda le formiche.|a:hank-pym,a:wasp
+hank-pym|Hank Pym|Henry Pym|Henry Pym (Earth-616)|Scienziato che ha scoperto le particelle Pym. È stato Ant-Man e Giant-Man, e ha creato Ultron.|l:wasp,n:ultron
+wasp|Wasp|Janet Van Dyne|Janet Van Dyne (Earth-616)|Stilista e fondatrice degli Avengers, a cui ha dato il nome. Vola alla dimensione di un insetto e colpisce con dardi di energia.|a:iron-man
+ultron|Ultron|Ultron|Ultron (Earth-616)|Intelligenza artificiale ribelle convinta che l'umanità vada estinta. Si ricostruisce sempre, spesso meglio di prima.|f:vision,n:iron-man
+vision|Visione|Visione|Vision (Earth-616)|Androide creato da Ultron per distruggere gli Avengers, che invece ne entra a far parte. Cerca di capire cosa significhi essere umano.|l:scarlet-witch,a:wonder-man
+scarlet-witch|Scarlet Witch|Wanda Maximoff|Wanda Maximoff (Earth-616)|Strega capace di piegare la probabilità e, nei momenti peggiori, la realtà stessa. Il dolore l'ha resa pericolosa quanto il talento.|f:quicksilver,a:agatha-harkness,f:wiccan,f:magneto,a:doctor-strange
+quicksilver|Quicksilver|Pietro Maximoff|Pietro Maximoff (Earth-616)|Velocista impaziente e fratello gemello di Wanda. Per lui il resto del mondo si muove sempre troppo piano.|l:crystal,f:magneto
+agatha-harkness|Agatha Harkness|Agatha Harkness|Agatha Harkness (Earth-616)|Strega antichissima sopravvissuta ai secoli. È stata governante dei Fantastici Quattro e maestra di Wanda.|a:mister-fantastic
+wonder-man|Wonder Man|Simon Williams|Simon Williams (Earth-616)|Industriale e poi attore, il suo corpo è fatto di energia ionica. La sua mente è servita da modello per Visione.|a:beast
+captain-marvel|Captain Marvel|Carol Danvers|Carol Danvers (Earth-616)|Pilota dell'aeronautica che ottiene poteri di origine Kree. Assorbe energia, vola nello spazio e affronta ogni crisi di petto.|a:ms-marvel,a:monica-rambeau,a:captain-marvell,n:rogue
+captain-marvell|Mar-Vell|Mar-Vell|Mar-Vell (Earth-616)|Ufficiale Kree inviato a spiare la Terra che sceglie di difenderla. La sua eredità ispira più di una generazione.|n:thanos
+monica-rambeau|Spectrum|Monica Rambeau|Monica Rambeau (Earth-616)|Ufficiale della guardia costiera di New Orleans che può trasformarsi in qualsiasi forma di energia. Ha guidato gli Avengers.|a:black-panther
+ms-marvel|Ms. Marvel|Kamala Khan|Kamala Khan (Earth-616)|Adolescente di Jersey City e grande fan degli eroi. Allunga e ingrandisce il corpo, ma il suo punto forte resta l'empatia.|a:nova
+black-panther|Pantera Nera|T'Challa|T'Challa (Earth-616)|Re del Wakanda, scienziato e guerriero benedetto dalla dea pantera. Mette sempre in conto le conseguenze per il suo popolo.|f:shuri,n:killmonger,l:storm,n:klaw,n:namor,a:okoye,a:captain-america
+shuri|Shuri|Shuri|Shuri (Earth-616)|Principessa del Wakanda, inventrice e per un periodo Pantera Nera. Porta con sé la memoria degli antenati.|a:okoye
+okoye|Okoye|Okoye|Okoye (Earth-616)|Guerriera delle Dora Milaje, il corpo d'élite che protegge il trono del Wakanda.|
+killmonger|Killmonger|Erik Killmonger|N'Jadaka (Earth-616)|Esule wakandiano addestrato fino alla perfezione, deciso a strappare il trono a T'Challa.|
+klaw|Klaw|Ulysses Klaue|Ulysses Klaw (Earth-616)|Fisico ladro di vibranio, trasformato in un essere di suono solido. È responsabile della morte del padre di T'Challa.|
+mbaku|M'Baku|M'Baku|M'Baku (Earth-616)|Guerriero wakandiano devoto al culto del gorilla bianco e sfidante storico di T'Challa.|n:black-panther
+doctor-strange|Doctor Strange|Stephen Strange|Stephen Strange (Earth-616)|Chirurgo arrogante che perde l'uso preciso delle mani e trova la magia. Da Stregone Supremo difende la realtà.|a:wong,l:clea,n:dormammu,n:mordo,n:nightmare,a:spider-man
+wong|Wong|Wong|Wong (Earth-616)|Maestro di arti marziali e custode del Sancta Sanctorum. Senza di lui Strange si perderebbe, e non solo tra i libri.|
+clea|Clea|Clea|Clea (Earth-616)|Maga della Dimensione Oscura, nipote di Dormammu. Allieva e poi compagna di Strange, ne ha anche preso il posto.|f:dormammu
+dormammu|Dormammu|Dormammu|Dormammu (Earth-616)|Sovrano della Dimensione Oscura, fatto di pura energia mistica. Vuole annettere ogni realtà al suo dominio.|
+mordo|Barone Mordo|Karl Mordo|Karl Mordo (Earth-616)|Allievo dell'Antico divorato dall'invidia, rivale di Strange fin dai primi giorni di apprendistato.|a:dormammu
+nightmare|Incubo|Incubo|Nightmare (Earth-616)|Signore della Dimensione dei Sogni, si nutre delle paure di chi dorme.|
+mephisto|Mefisto|Mefisto|Mephisto (Earth-616)|Demone che stringe patti rovinosi e colleziona anime. La sua arma migliore è una promessa allettante.|n:silver-surfer,n:ghost-rider,n:spider-man,n:doctor-doom
+ghost-rider|Ghost Rider|Johnny Blaze|Johnathon Blaze (Earth-616)|Motociclista acrobata legato a uno spirito di vendetta. Il suo sguardo fa sentire ai colpevoli il dolore che hanno causato.|a:blade,f:danny-ketch
+danny-ketch|Danny Ketch|Daniel Ketch|Daniel Ketch (Earth-616)|Ragazzo di Brooklyn che trova una moto stregata in un cimitero e diventa a sua volta Ghost Rider.|
+robbie-reyes|Robbie Reyes|Roberto Reyes|Roberto Reyes (Earth-616)|Meccanico di Los Angeles che guida un'auto posseduta. Combatte per proteggere il fratello minore.|a:ghost-rider
+blade|Blade|Eric Brooks|Eric Brooks (Earth-616)|Cacciatore di vampiri per metà vampiro lui stesso. Ne ha la forza ma non la vulnerabilità al sole.|n:dracula,a:moon-knight
+dracula|Dracula|Vlad Dracula|Vlad Dracula (Earth-616)|Principe di Valacchia divenuto signore dei vampiri. Governa la notte con orgoglio aristocratico.|n:elsa-bloodstone
+elsa-bloodstone|Elsa Bloodstone|Elsa Bloodstone|Elsa Bloodstone (Earth-616)|Cacciatrice di mostri per eredità familiare, armata di fucili e di un sarcasmo implacabile.|a:monica-rambeau,a:man-thing
+man-thing|Man-Thing|Theodore Sallis|Theodore Sallis (Earth-616)|Scienziato divenuto creatura delle paludi. Percepisce le emozioni e il suo tocco brucia chi ha paura.|
+moon-knight|Moon Knight|Marc Spector|Marc Spector (Earth-616)|Ex mercenario salvato dal dio lunare Khonshu. Convive con più identità e le usa tutte per proteggere chi viaggia di notte.|a:tigra
+daredevil|Daredevil|Matt Murdock|Matthew Murdock (Earth-616)|Avvocato cieco di Hell's Kitchen con sensi amplificati. Di giorno crede nella legge, di notte la integra con i pugni.|n:kingpin,l:elektra,n:bullseye,a:punisher,a:luke-cage,a:jessica-jones,a:spider-man
+elektra|Elektra|Elektra Natchios|Elektra Natchios (Earth-616)|Assassina addestrata da maestri ninja, amore tormentato di Matt Murdock. In seguito ha indossato anche lei i panni di Daredevil.|n:bullseye,n:kingpin
+kingpin|Kingpin|Wilson Fisk|Wilson Fisk (Earth-616)|Boss del crimine di New York dietro una facciata da uomo d'affari. La sua mole è tutta muscoli, e pazienza.|n:spider-man,a:bullseye,f:echo
+bullseye|Bullseye|Sconosciuto|Bullseye (Lester) (Earth-616)|Assassino che trasforma qualsiasi oggetto in un proiettile mortale. Uccidere per lui è una forma di vanità.|n:punisher
+echo|Echo|Maya Lopez|Maya Lopez (Earth-616)|Artista e combattente sorda che replica alla perfezione i movimenti che vede.|a:daredevil,l:moon-knight
+punisher|Punisher|Frank Castle|Frank Castle (Earth-616)|Veterano che, persa la famiglia in una sparatoria mafiosa, conduce una guerra senza regole contro il crimine.|n:kingpin,n:jigsaw
+jigsaw|Mosaico|Billy Russo|William Russo (Earth-616)|Sicario di bell'aspetto sfigurato dal Punisher, consumato dal desiderio di vendetta.|
+luke-cage|Luke Cage|Carl Lucas|Lucas Cage (Earth-616)|Uomo ingiustamente incarcerato a cui un esperimento ha reso la pelle quasi impenetrabile. Protegge Harlem in prima persona.|l:jessica-jones,a:iron-fist
+iron-fist|Iron Fist|Danny Rand|Daniel Rand (Earth-616)|Orfano addestrato nella città mistica di K'un-Lun. Concentra il proprio chi in un pugno devastante.|l:misty-knight,a:shang-chi
+jessica-jones|Jessica Jones|Jessica Jones|Jessica Jones (Earth-616)|Ex supereroina diventata investigatrice privata. Porta le cicatrici del controllo dell'Uomo Porpora e non si arrende.|n:purple-man,a:captain-marvel
+purple-man|Uomo Porpora|Zebediah Killgrave|Zebediah Killgrave (Earth-616)|Ex spia dalla pelle viola la cui voce impone obbedienza. Uno dei criminali più inquietanti in circolazione.|n:daredevil
+misty-knight|Misty Knight|Mercedes Knight|Mercedes Knight (Earth-616)|Ex poliziotta con un braccio bionico, investigatrice e guida naturale degli eroi di strada.|a:colleen-wing,a:luke-cage
+colleen-wing|Colleen Wing|Colleen Wing|Colleen Wing (Earth-616)|Spadaccina di tradizione samurai e socia di Misty Knight nella loro agenzia investigativa.|a:iron-fist
+shang-chi|Shang-Chi|Shang-Chi|Shang-Chi (Earth-616)|Maestro assoluto di kung fu, cresciuto come arma da un padre criminale a cui si è ribellato.|a:spider-man
+mister-fantastic|Mister Fantastic|Reed Richards|Reed Richards (Earth-616)|Scienziato dalla mente elastica quanto il corpo. Guida i Fantastici Quattro in esplorazioni ai confini del possibile.|l:invisible-woman,a:thing,n:doctor-doom,f:franklin-richards,f:valeria-richards,f:human-torch,n:galactus
+invisible-woman|Donna Invisibile|Susan Storm|Susan Storm (Earth-616)|Piega la luce e crea campi di forza. Spesso sottovalutata, è probabilmente la più potente dei Fantastici Quattro.|f:human-torch,a:thing,f:franklin-richards,f:valeria-richards,l:namor
+human-torch|Torcia Umana|Johnny Storm|Jonathan Storm (Earth-616)|Fratello minore di Susan, impulsivo e brillante. Si avvolge nelle fiamme, vola e ama essere al centro della scena.|a:thing,l:crystal
+thing|La Cosa|Ben Grimm|Benjamin Grimm (Earth-616)|Pilota trasformato in un gigante dalla pelle rocciosa. Sotto la scorza ruvida c'è il cuore dei Fantastici Quattro.|n:doctor-doom
+franklin-richards|Franklin Richards|Franklin Richards|Franklin Richards (Earth-616)|Figlio di Reed e Susan con un potere capace di creare interi universi, chiuso nella vita di un ragazzo.|f:valeria-richards,a:galactus
+valeria-richards|Valeria Richards|Valeria Richards|Valeria Richards (Earth-616)|Secondogenita di Reed e Susan, con un'intelligenza che da bambina rivaleggia già con quella del padre.|a:doctor-doom
+doctor-doom|Dottor Destino|Victor von Doom|Victor von Doom (Earth-616)|Sovrano di Latveria che unisce scienza e magia. È convinto che il mondo sarebbe perfetto sotto il suo comando.|a:namor,n:doctor-strange
+silver-surfer|Silver Surfer|Norrin Radd|Norrin Radd (Earth-616)|Si sacrifica come araldo di Galactus per salvare il proprio pianeta. Solca il cosmo in cerca di riscatto e libertà.|a:galactus,n:thanos,a:adam-warlock
+galactus|Galactus|Galan|Galan (Earth-616)|Sopravvissuto all'universo precedente, consuma pianeti per vivere. Non si ritiene malvagio, ma necessario.|
+namor|Namor|Namor McKenzie|Namor McKenzie (Earth-616)|Re di Atlantide, figlio di due mondi e fedele soprattutto al mare. Alleato o nemico secondo l'umore.|a:captain-america,a:human-torch,n:attuma
+attuma|Attuma|Attuma|Attuma (Earth-616)|Signore della guerra subacqueo convinto di essere il legittimo re di Atlantide.|
+black-bolt|Freccia Nera|Blackagar Boltagon|Blackagar Boltagon (Earth-616)|Re degli Inumani, costretto al silenzio: un suo sussurro può abbattere una montagna.|l:medusa,f:maximus,a:karnak,a:gorgon,f:crystal,a:lockjaw
+medusa|Medusa|Medusalith Amaquelin|Medusalith Amaquelin (Earth-616)|Regina degli Inumani e voce del marito Freccia Nera. I suoi capelli si muovono come centinaia di braccia.|f:crystal,a:invisible-woman
+crystal|Crystal|Crystalia Amaquelin|Crystalia Amaquelin (Earth-616)|Principessa inumana che governa fuoco, aria, acqua e terra. È stata anche una dei Fantastici Quattro.|a:lockjaw
+maximus|Maximus|Maximus Boltagon|Maximus Boltagon (Earth-616)|Fratello di Freccia Nera, geniale e instabile, perennemente in cerca di un modo per prendersi il trono.|
+karnak|Karnak|Karnak Mander-Azur|Karnak Mander-Azur (Earth-616)|Filosofo e combattente inumano che individua il punto debole di qualsiasi cosa, idee comprese.|f:gorgon
+gorgon|Gorgon|Gorgon Petragon|Gorgon Petragon (Earth-616)|Guardia reale inumana con zoccoli capaci di scatenare terremoti.|
+lockjaw|Lockjaw|Lockjaw|Lockjaw (Earth-616)|Enorme cane inumano che teletrasporta se stesso e i compagni ovunque, perfino tra dimensioni.|a:ms-marvel
+quake|Quake|Daisy Johnson|Daisy Johnson (Earth-616)|Agente segreta che genera vibrazioni sismiche. Ha diretto lo S.H.I.E.L.D. giovanissima.|a:nick-fury,a:phil-coulson
+star-lord|Star-Lord|Peter Quill|Peter Quill (Earth-616)|Figlio di una terrestre e di un sovrano alieno. Guida i Guardiani della Galassia tra piani improvvisati e colpi di fortuna.|l:gamora,a:rocket-raccoon,a:groot,a:drax,l:shadowcat,n:thanos
+gamora|Gamora|Gamora|Gamora (Earth-616)|Cresciuta e addestrata da Thanos come arma, gli si ribella. È considerata tra le guerriere più letali della galassia.|f:thanos,f:nebula,a:drax,a:adam-warlock
+drax|Drax il Distruttore|Arthur Douglas|Arthur Douglas (Earth-616)|Uomo ucciso con la famiglia e rinato in un corpo costruito per un solo scopo: eliminare Thanos.|n:thanos,f:moondragon
+rocket-raccoon|Rocket Raccoon|Rocket|Rocket Raccoon (Earth-616)|Procione modificato geneticamente, tattico ed esperto di armi pesanti. Permaloso, ma leale fino in fondo.|a:groot
+groot|Groot|Groot|Groot (Earth-616)|Creatura arborea del Pianeta X che ricresce da un ramoscello. Il suo vocabolario è ridotto, il suo affetto no.|
+mantis|Mantis|Mantis|Mantis (Brandt) (Earth-616)|Combattente ed empatica legata a una profezia cosmica. Percepisce i sentimenti e trova i punti deboli.|a:star-lord
+nebula|Nebula|Nebula|Nebula (Earth-616)|Pirata spaziale in parte cibernetica che rivendica un legame con Thanos. Per un breve momento ha dominato l'universo.|f:thanos
+moondragon|Moondragon|Heather Douglas|Heather Douglas (Earth-616)|Telepate cresciuta dai monaci di Titano, figlia di Drax. Unisce disciplina marziale e una sicurezza spesso eccessiva.|a:phyla-vell
+phyla-vell|Quasar|Phyla-Vell|Phyla-Vell (Earth-616)|Guerriera cosmica nata dal patrimonio genetico di Mar-Vell. È legata a Moondragon oltre la morte.|f:captain-marvell
+yondu|Yondu|Yondu Udonta|Yondu Udonta (Earth-691)|Cacciatore di Centauri IV e membro dei Guardiani originali, nel futuro. Guida le sue frecce con un fischio.|
+cosmo|Cosmo|Cosmo|Cosmo (Earth-616)|Cane spaziale sovietico con poteri telepatici, a lungo responsabile della sicurezza della stazione Knowhere.|a:star-lord,a:rocket-raccoon
+adam-warlock|Adam Warlock|Adam Warlock|Adam Warlock (Earth-616)|Essere artificiale creato come umano perfetto. Muore e rinasce, custode dell'equilibrio cosmico.|n:thanos,n:magus
+magus|Magus|Magus|Magus (Earth-7528)|Versione oscura di Adam Warlock che governa con il fanatismo un impero religioso.|
+nova|Nova|Richard Rider|Richard Rider (Earth-616)|Liceale scelto dai Nova Corps, cresciuto fino a sostenere da solo l'intera forza del corpo.|a:star-lord,n:annihilus
+quasar|Wendell Vaughn|Wendell Vaughn|Wendell Vaughn (Earth-616)|Portatore delle bande quantiche e a lungo protettore dell'universo.|a:nova
+annihilus|Annihilus|Annihilus|Annihilus (Earth-616)|Signore insettoide della Zona Negativa. Teme la morte al punto da voler eliminare ogni altra vita.|n:mister-fantastic
+ronan|Ronan l'Accusatore|Ronan|Ronan (Earth-616)|Giudice supremo dell'impero Kree, inflessibile nell'applicare la legge con il suo martello.|n:captain-marvell,l:crystal
+gladiator|Gladiatore|Kallark|Kallark (Earth-616)|Pretoriano e poi sovrano dell'impero Shi'ar. La sua forza cresce insieme alla fiducia in sé.|a:professor-x
+thanos|Thanos|Thanos|Thanos (Earth-616)|Titano innamorato della Morte e disposto a sterminare metà dell'universo per conquistarla.|l:death,n:captain-america,n:thor
+death|Morte|Morte|Death (Earth-616)|Personificazione cosmica della fine di ogni vita. Parla di rado e non ha bisogno di minacciare.|a:eternity,l:deadpool
+eternity|Eternità|Eternità|Eternity (Earth-616)|Incarnazione dell'universo stesso e della vita che contiene. Si manifesta come una sagoma piena di stelle.|a:doctor-strange,a:living-tribunal
+living-tribunal|Tribunale Vivente|Tribunale Vivente|Living Tribunal (Multiverse)|Giudice cosmico dai tre volti che veglia sull'equilibrio dell'intero multiverso.|
+one-above-all|L'Uno al di sopra di tutto|Sconosciuto|One Above All (Multiverse)|Essere supremo all'origine del multiverso. Interviene di rado e assume l'aspetto che preferisce.|a:living-tribunal
+beyonder|Arcano|Arcano|Beyonder (Earth-616)|Entità quasi onnipotente che rapisce eroi e criminali per osservarne la natura in una guerra.|n:doctor-doom,a:molecule-man
+molecule-man|Uomo Molecola|Owen Reece|Owen Reece (Earth-616)|Tecnico insicuro che controlla ogni molecola. Il suo potere regge le fondamenta del multiverso.|n:mister-fantastic
+watcher|Osservatore|Uatu|Uatu (Earth-616)|Membro di una razza antichissima votata a guardare senza intervenire. Con la Terra ha infranto spesso il giuramento.|a:mister-fantastic
+ego|Ego|Ego|Ego (Earth-616)|Pianeta vivente dotato di coscienza e di un orgoglio in scala.|n:thor,n:galactus
+sentry|Sentry|Robert Reynolds|Robert Reynolds (Earth-616)|Uomo fragile con una potenza smisurata e un'ombra interiore, Void, altrettanto grande.|a:hulk,n:knull
+hyperion|Hyperion|Marcus Milton|Marcus Milton (Earth-13034)|Ultimo superstite di un mondo distrutto, accolto dagli Avengers nella nuova realtà.|a:thor
+kang|Kang il Conquistatore|Nathaniel Richards|Nathaniel Richards (Kang) (Earth-6311)|Viaggiatore del XXXI secolo che combatte per dominare il tempo, spesso contro altre versioni di sé.|n:iron-man,n:captain-america,n:thor
+taskmaster|Taskmaster|Tony Masters|Anthony Masters (Earth-616)|Mercenario e istruttore che replica ogni stile di lotta osservato, al prezzo dei propri ricordi.|a:deadpool,n:captain-america
+modok|M.O.D.O.K.|George Tarleton|George Tarleton (Earth-616)|Tecnico trasformato in una testa gigantesca progettata per calcolare e uccidere.|n:captain-america,n:iron-man
+moonstone|Moonstone|Karla Sofen|Karla Sofen (Earth-616)|Psicologa manipolatrice che ricava i poteri da una gemma aliena. Membro storico dei Thunderbolts.|a:songbird,n:captain-marvel
+songbird|Songbird|Melissa Gold|Melissa Gold (Earth-616)|Ex criminale che crea oggetti solidi con la voce. Nei Thunderbolts ha trovato una seconda possibilità autentica.|
+absorbing-man|Uomo Assorbente|Carl Creel|Carl Creel (Earth-616)|Ex pugile che assume le proprietà di ciò che tocca, dal cemento all'uru.|n:thor,n:hulk
+squirrel-girl|Squirrel Girl|Doreen Green|Doreen Green (Earth-616)|Studentessa di informatica con la forza e gli amici di uno scoiattolo. Vince spesso, e spesso parlando.|a:iron-man
+wiccan|Wiccan|Billy Kaplan|William Kaplan (Earth-616)|Giovane mago legato all'anima dei figli di Wanda. Membro fondatore dei Giovani Vendicatori.|l:hulkling,f:speed
+hulkling|Hulkling|Teddy Altman|Theodore Altman (Earth-616)|Mutaforma per metà Kree e per metà Skrull, chiamato a unire due imperi nemici.|f:captain-marvell
+speed|Speed|Tommy Shepherd|Thomas Shepherd (Earth-616)|Velocista sfrontato e fratello d'anima di Wiccan.|f:scarlet-witch
+america-chavez|America Chavez|America Chavez|America Chavez (Earth-616)|Ragazza dalla forza enorme che apre con un pugno portali a forma di stella tra le realtà.|a:captain-marvel
+hellcat|Hellcat|Patsy Walker|Patricia Walker (Earth-616)|Da protagonista di fumetti per ragazze a eroina con sensibilità mistica, sempre pronta alla battuta.|a:valkyrie
+tigra|Tigra|Greer Nelson|Greer Nelson (Earth-616)|Donna trasformata in guerriera felina dal popolo gatto. Avenger e ex poliziotta.|a:hank-pym
+professor-x|Professor X|Charles Xavier|Charles Xavier (Earth-616)|Telepate che sogna la convivenza tra umani e mutanti. Fonda gli X-Men e porta il peso di segreti scomodi.|n:magneto,f:legion,f:juggernaut,a:cyclops,f:cassandra-nova,a:jean-grey,a:beast
+magneto|Magneto|Max Eisenhardt|Max Eisenhardt (Earth-616)|Sopravvissuto alla Shoah e signore del magnetismo. Ha giurato che i mutanti non subiranno mai lo stesso destino.|f:polaris,a:mystique,n:wolverine,a:toad
+cyclops|Ciclope|Scott Summers|Scott Summers (Earth-616)|Primo allievo di Xavier e stratega degli X-Men. Dai suoi occhi esce un raggio che non può spegnere da solo.|l:jean-grey,l:emma-frost,f:havok,f:cable,n:mister-sinister,a:wolverine
+jean-grey|Jean Grey|Jean Grey|Jean Grey (Earth-616)|Telepate e telecinetica tra le più potenti, legata alla forza cosmica della Fenice.|l:wolverine,f:cable,a:storm,f:rachel-summers
+wolverine|Wolverine|James Howlett|James Howlett (Earth-616)|Mutante dal lungo passato rimosso, con artigli e scheletro rivestiti di adamantio. Burbero, ma sempre presente per i più giovani.|n:sabretooth,f:x-23,f:daken,a:storm,a:nightcrawler,a:jubilee,n:lady-deathstrike
+storm|Tempesta|Ororo Munroe|Ororo Munroe (Earth-616)|Cresciuta al Cairo e venerata come una dea, comanda ogni fenomeno atmosferico. Guida gli X-Men con fermezza regale.|a:shadowcat,l:forge,a:callisto
+beast|Bestia|Henry McCoy|Henry McCoy (Earth-616)|Biochimico coltissimo in un corpo agile e coperto di pelo blu. La ricerca lo ha spinto oltre più di un limite etico.|a:iceman
+iceman|Uomo Ghiaccio|Bobby Drake|Robert Drake (Earth-616)|Tra i primi X-Men, il più scherzoso. Abbassa la temperatura e rimodella il ghiaccio, compreso il proprio corpo.|a:spider-man,a:firestar
+angel|Arcangelo|Warren Worthington III|Warren Worthington III (Earth-616)|Ereditiere dalle ali piumate, trasformato da Apocalisse in uno dei suoi Cavalieri con ali di metallo.|n:apocalypse,l:psylocke,a:iceman
+nightcrawler|Nightcrawler|Kurt Wagner|Kurt Wagner (Earth-616)|Acrobata tedesco dall'aspetto demoniaco e dall'animo gentile. Si teletrasporta in una nuvola di zolfo.|f:mystique,a:shadowcat,f:rogue,a:colossus
+colossus|Colosso|Piotr Rasputin|Piotr Rasputin (Earth-616)|Contadino siberiano e pittore che trasforma il corpo in acciaio organico.|l:shadowcat,f:magik,a:wolverine
+shadowcat|Shadowcat|Kitty Pryde|Katherine Pryde (Earth-616)|Entrata giovanissima negli X-Men, attraversa la materia solida. Col tempo ne è diventata una guida.|a:wolverine
+magik|Magik|Illyana Rasputina|Illyana Rasputina (Earth-616)|Sorella di Colosso, cresciuta in un limbo demoniaco di cui diventa sovrana. Apre dischi di teletrasporto.|a:sunspot,a:doctor-strange
+rogue|Rogue|Anna Marie|Anna Marie (Earth-616)|Assorbe poteri e ricordi con il contatto della pelle. Il suo dono l'ha tenuta a lungo lontana dagli altri.|l:gambit,f:mystique,a:wolverine
+gambit|Gambit|Remy LeBeau|Remy LeBeau (Earth-616)|Ladro di New Orleans che carica gli oggetti di energia cinetica, a partire dalle carte da gioco.|n:mister-sinister,a:storm
+psylocke|Psylocke|Elizabeth Braddock|Elizabeth Braddock (Earth-616)|Telepate britannica che materializza la mente in una lama. Oggi porta il titolo di Captain Britain.|f:captain-britain
+captain-britain|Captain Britain|Brian Braddock|Brian Braddock (Earth-616)|Fisico inglese scelto da Merlino come difensore del regno. Tra i fondatori di Excalibur.|a:nightcrawler,a:shadowcat
+emma-frost|Emma Frost|Emma Frost|Emma Frost (Earth-616)|Telepate dal gusto tagliente, passata dal Club Infernale all'insegnamento. Può mutare il corpo in diamante.|a:sebastian-shaw,n:cassandra-nova
+havok|Havok|Alex Summers|Alexander Summers (Earth-616)|Fratello di Ciclope, assorbe energia cosmica e la rilascia come plasma. Ha guidato X-Factor.|l:polaris
+polaris|Polaris|Lorna Dane|Lorna Dane (Earth-616)|Padroneggia il magnetismo come il padre Magneto, ma cerca una strada tutta sua.|
+jubilee|Jubilee|Jubilation Lee|Jubilation Lee (Earth-616)|Ragazza di Los Angeles che lancia fuochi d'artificio di plasma. Trova negli X-Men la famiglia perduta.|
+bishop|Bishop|Lucas Bishop|Lucas Bishop (Earth-1191)|Agente di polizia mutante venuto da un futuro oppressivo. Assorbe energia e la restituisce.|a:storm,n:cable
+cable|Cable|Nathan Summers|Nathan Summers (Earth-616)|Figlio di Ciclope cresciuto in un futuro in guerra. Soldato telecinetico che combatte un virus tecnologico nel proprio corpo.|a:deadpool,a:domino,f:hope-summers,n:apocalypse,n:stryfe
+stryfe|Stryfe|Stryfe|Nathan Summers (Stryfe) (Earth-4935)|Clone di Cable allevato da Apocalisse, terrorista e tiranno mancato.|n:cyclops
+hope-summers|Hope Summers|Hope Summers|Hope Summers (Earth-616)|Prima mutante nata dopo una lunga estinzione, cresciuta da Cable nel tempo. Imita i poteri di chi le sta vicino.|a:cyclops
+rachel-summers|Rachel Summers|Rachel Summers|Rachel Summers (Earth-811)|Figlia di Scott e Jean giunta da un futuro dominato dalle Sentinelle. Ha a lungo ospitato la Fenice.|f:cyclops,a:captain-britain
+domino|Domino|Neena Thurman|Neena Thurman (Earth-616)|Mercenaria che piega la fortuna a proprio favore. Le basta trovarsi in mezzo all'azione perché le cose vadano bene.|a:deadpool
+deadpool|Deadpool|Wade Wilson|Wade Wilson (Earth-616)|Mercenario sfigurato da un esperimento che lo ha reso quasi immortale. Parla troppo, anche con il lettore.|a:wolverine,a:spider-man,n:ajax
+ajax|Ajax|Francis|Francis Fanny (Earth-616)|Responsabile del laboratorio in cui Wade Wilson fu torturato, incapace di provare dolore.|
+x-23|X-23|Laura Kinney|Laura Kinney (Earth-616)|Creata in laboratorio dal codice genetico di Wolverine per uccidere. Ha scelto di ereditarne il nome e gli ideali.|f:daken,a:angel
+daken|Daken|Akihiro|Akihiro (Earth-616)|Figlio di Wolverine, seducente e manipolatore, cresciuto con l'odio per il padre.|
+sabretooth|Sabretooth|Victor Creed|Victor Creed (Earth-616)|Predatore sadico con sensi e guarigione simili a quelli di Wolverine, che perseguita da decenni.|a:mystique
+lady-deathstrike|Lady Deathstrike|Yuriko Oyama|Yuriko Oyama (Earth-616)|Guerriera divenuta cyborg per vendicare il padre e riprendere il segreto dell'adamantio.|
+mystique|Mystique|Raven Darkhölme|Raven Darkholme (Earth-616)|Mutaforma e spia dai molti volti. Gli affetti sono l'unica cosa che non riesce a fingere.|l:destiny,a:pyro
+destiny|Destiny|Irene Adler|Irene Adler (Earth-616)|Veggente cieca i cui diari descrivono il futuro dei mutanti. Compagna di vita di Mystique.|f:rogue
+pyro|Pyro|St. John Allerdyce|St. John Allerdyce (Earth-616)|Scrittore australiano che controlla e modella il fuoco, ma non può crearlo.|a:blob
+blob|Blob|Fred Dukes|Frederick Dukes (Earth-616)|Fenomeno da circo impossibile da smuovere quando pianta i piedi a terra.|a:toad,n:wolverine
+toad|Toad|Mortimer Toynbee|Mortimer Toynbee (Earth-616)|Servitore maltrattato di Magneto, agile e dalla lingua prensile, in cerca di rispetto.|
+juggernaut|Fenomeno|Cain Marko|Cain Marko (Earth-616)|Fratellastro di Xavier potenziato da una gemma mistica. Una volta partito, quasi nulla lo ferma.|n:hulk,a:black-tom
+black-tom|Black Tom|Thomas Cassidy|Thomas Cassidy (Earth-616)|Criminale irlandese e migliore amico del Fenomeno, capace di fondersi con le piante.|f:banshee
+banshee|Banshee|Sean Cassidy|Sean Cassidy (Earth-616)|Ex agente dell'Interpol con un urlo sonico che lo fa volare. Ha guidato i ragazzi di Generation X.|a:emma-frost,a:jubilee
+apocalypse|Apocalisse|En Sabah Nur|En Sabah Nur (Earth-616)|Mutante nato nell'antico Egitto e convinto che solo i forti meritino di vivere. Mette alla prova le civiltà da millenni.|n:cyclops,n:professor-x,a:mister-sinister
+mister-sinister|Sinistro|Nathaniel Essex|Nathaniel Essex (Original) (Earth-616)|Genetista vittoriano ossessionato dalla famiglia Summers e dalla clonazione.|f:madelyne-pryor
+madelyne-pryor|Madelyne Pryor|Madelyne Pryor|Madelyne Pryor (Earth-616)|Clone di Jean Grey tradita da chi amava, divenuta la Regina dei Goblin.|l:cyclops,l:havok,f:cable
+legion|Legione|David Haller|David Haller (Earth-616)|Figlio di Xavier con innumerevoli personalità, ognuna con un proprio potere.|a:magik
+cassandra-nova|Cassandra Nova|Cassandra Nova|Cassandra Nova Xavier (Earth-616)|Ombra psichica gemella di Xavier, mossa da un odio totale verso i mutanti.|n:cyclops
+onslaught|Onslaught|Onslaught|Onslaught (Psychic Entity) (Earth-616)|Entità nata dall'unione dei lati oscuri di Xavier e Magneto.|f:professor-x,f:magneto,n:hulk
+sebastian-shaw|Sebastian Shaw|Sebastian Shaw|Sebastian Shaw (Earth-616)|Magnate del Club Infernale che trasforma in forza ogni colpo ricevuto.|n:storm,n:shadowcat
+callisto|Callisto|Callisto|Callisto (Earth-616)|Guida dei Morlock, i mutanti rifugiati nelle gallerie sotto New York. Combatte con sensi affilati.|
+sunspot|Sunspot|Roberto da Costa|Roberto Da Costa (Earth-616)|Giovane brasiliano che assorbe energia solare e la converte in forza. Nuovo Mutante e poi imprenditore.|a:cannonball
+cannonball|Cannonball|Sam Guthrie|Samuel Guthrie (Earth-616)|Ragazzo del Kentucky che vola come un razzo e, mentre lo fa, è quasi invulnerabile.|a:cable
+wolfsbane|Wolfsbane|Rahne Sinclair|Rahne Sinclair (Earth-616)|Mutante scozzese che assume la forma di un lupo, combattuta tra fede e istinto.|a:sunspot,a:danielle-moonstar
+danielle-moonstar|Danielle Moonstar|Danielle Moonstar|Danielle Moonstar (Earth-616)|Guida cheyenne dei Nuovi Mutanti. Materializza paure e desideri, ed è stata una Valchiria.|a:magik
+warpath|Warpath|James Proudstar|James Proudstar (Earth-616)|Guerriero apache dalla forza e velocità eccezionali, mosso dal ricordo del fratello caduto.|a:x-23,a:cable
+forge|Forge|Forge|Forge (Earth-616)|Inventore mutante che intuisce il funzionamento di ogni macchina e ne costruisce di impossibili.|a:cable
+multiple-man|Uomo Multiplo|Jamie Madrox|James Madrox (Earth-616)|Crea copie di sé a ogni urto e dirige con loro un'agenzia investigativa.|a:wolfsbane,a:havok
+dazzler|Dazzler|Alison Blaire|Alison Blaire (Earth-616)|Cantante che trasforma il suono in luce. Preferirebbe il palco al campo di battaglia.|l:longshot,a:rogue
+longshot|Longshot|Longshot|Longshot (Mojoverse)|Ribelle artificiale fuggito da una dimensione ossessionata dallo spettacolo, protetto dalla fortuna.|a:rogue
+firestar|Firestar|Angelica Jones|Angelica Jones (Earth-616)|Mutante che genera microonde. Dopo un inizio nei Nuovi Guerrieri ha servito con Avengers e X-Men.|a:nova

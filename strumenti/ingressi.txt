@@ -1,0 +1,187 @@
+# id|come è entrato nel team principale (testo originale, fatti da Marvel Database). Un ? iniziale = la fonte non chiarisce l'ingresso
+modok|Nato George Tarleton, lavorava già per l'A.I.M. come tecnico: l'organizzazione lo trasformò nella creatura che poi ne prese il comando.
+odin|Appartiene ad Asgard per nascita: è un discendente di Buri e ne è diventato il sovrano.
+hela|È legata ad Asgard dal suo ruolo: regna sui morti e da sempre vuole per sé le anime degli dèi. Sulle sue origini esistono versioni diverse.
+beta-ray-bill|Dopo aver sollevato Mjolnir sconfisse Thor in duello. Odino restituì il martello al figlio e fece forgiare per Bill Stormbreaker, legandolo così ad Asgard.
+surtur|Non è un membro ma un nemico: è il gigante di fuoco di Muspelheim, avversario mortale di Odino e Thor.
+loki|È figlio di Laufey, re dei Giganti di Ghiaccio. Morto il padre in battaglia, Odino lo adottò e lo crebbe accanto a Thor.
+fenris|Appartiene al mondo di Asgard per nascita: si dice che sia figlio di Loki e della gigantessa Angerboda. Cresciuto, fu incatenato dagli dèi che ne avevano paura.
+executioner|È figlio di un Gigante delle Tempeste e di un'asgardiana, quindi per metà appartiene ad Asgard dalla nascita.
+sif|È asgardiana, sorella di Heimdall e guerriera del regno fin dalla giovinezza.
+jane-foster|Umana legata a Thor, accettò il suo invito a rappresentare la Terra nel Congresso dei Mondi. Quando Thor perse Mjolnir fu lei a sollevarlo.
+malekith|Non è asgardiano: è un elfo oscuro di Svartalfheim, uno dei mondi legati ad Asgard, di cui è un nemico storico.
+enchantress|È nata ad Asgard da genitori sconosciuti e lì ha imparato la magia che l'ha resa temuta.
+heimdall|Asgardiano, respinse un assalto dei Giganti delle Tempeste. Odino lo scelse allora come guardiano del ponte Bifrost.
+hyperion|Era tenuto prigioniero quando gli Avengers lo liberarono e gli offrirono un posto in squadra.
+hercules|Combatté contro gli Avengers sotto l'incantesimo di Amora, poi la squadra lo ospitò nella propria villa. Dopo aver aiutato a lungo il gruppo, divenne membro ufficiale.
+hulk|È tra i fondatori: Loki lo fece passare per colpevole e gli eroi accorsi scoprirono l'inganno. Entrò anche per smettere di essere braccato.
+sentry|I New Avengers gli offrirono un posto per due motivi: avevano bisogno della sua potenza e volevano tenerlo d'occhio.
+thor|È tra i fondatori: Loki usò Hulk per provocarlo, ma Thor catturò il fratello e svelò l'inganno agli altri eroi. Da quell'incontro nacque la squadra.
+iron-man|È tra i fondatori: rispose alla richiesta d'aiuto deviata da Loki e affrontò Hulk. Poi offrì al gruppo la villa di Tony Stark come sede.
+she-hulk|Fu Janet Van Dyne, la Wasp, a chiederle di entrare. Accettò volentieri e le due divennero grandi amiche.
+wonder-man|Entrò come infiltrato: disse agli Avengers di essere in fin di vita e loro lo accolsero. Si sacrificò per salvarli e tornò in squadra anni dopo.
+war-machine|Fu invitato negli Avengers della Costa Ovest da Occhio di Falco, convinto di parlare con il primo Iron Man.
+ares|Con la registrazione dei supereroi fu cercato per la nuova formazione dei Mighty Avengers. In seguito passò alla squadra di Norman Osborn.
+captain-marvel|?Era già di casa tra gli Avengers come Ms. Marvel, ma la scheda non descrive il momento dell'ingresso. Rientrò più tardi con il nome di Warbird.
+scarlet-witch|Lasciata la Confraternita di Magneto, chiese rifugio agli Avengers con il fratello. Entrarono insieme a Occhio di Falco, sotto la guida di Capitan America.
+robbie-reyes|Fu uno degli eroi riuniti dall'attacco dell'Esercito Finale. Dopo la vittoria provò a restare in squadra, anche se non si sentiva all'altezza.
+hank-pym|È tra i fondatori: come Ant-Man rispose con Wasp alla richiesta d'aiuto deviata da Loki e affrontò Hulk prima di scoprire l'inganno.
+spider-man|Aiutò un gruppo di eroi a fermare un'evasione di massa dal carcere Raft. Risolta l'emergenza restarono insieme come New Avengers.
+quasar|Entrò in una formazione rinnovata con Capitan America, Pantera Nera, She-Hulk, Thor e Gilgamesh, ai tempi dell'Isola degli Avengers.
+vision|Ultron lo creò per distruggere gli Avengers, ma lui si ribellò al suo creatore e la squadra lo accolse.
+spider-woman|Fu reclutata da Wolverine in una nuova formazione dei New Avengers, poi invitata anche negli Avengers.
+winter-soldier|Finita la guerra tra supereroi, Steve Rogers scelse Bucky per i nuovi Avengers. In precedenza aveva già offerto casa sua come base ai New Avengers.
+quicksilver|Cercò rifugio dagli Avengers con la sorella Wanda. Con Occhio di Falco presero il posto dei fondatori, che volevano una pausa.
+monica-rambeau|Conobbe gli Avengers agli inizi della carriera, quando si faceva chiamare Captain Marvel, e divenne in fretta membro effettivo.
+wasp|È tra i fondatori: affrontò Hulk con Ant-Man e Iron Man, poi, scoperto l'inganno di Loki, propose lei il nome Avengers.
+firestar|Aiutò la squadra contro Morgan Le Fay con l'amico Justice. Occhio di Falco li sostenne ed entrarono come riserve.
+captain-america|Gli Avengers lo ritrovarono congelato, decenni dopo la Seconda guerra mondiale. Una volta sveglio combatté al loro fianco ed entrò in squadra.
+ant-man|Per anni ha aiutato gli Avengers da esterno. Dopo la caduta del regime di Kang gli offrirono un posto e Scott Lang accettò.
+black-widow|Da ex spia si candidò dopo aver aiutato gli Avengers contro gli Ultroidi. Dovette però rinunciare per una missione di Nick Fury ed entrò solo in seguito.
+tigra|Moondragon la spinse a candidarsi con altri eroi. Più tardi Occhio di Falco la invitò negli Avengers della Costa Ovest.
+hawkeye|Si presentò agli Avengers dicendo di voler cambiare vita. Iron Man garantì per lui e gli fece ottenere il posto.
+shang-chi|Capitan America lo reclutò quando il nucleo della squadra fu catturato su Marte e serviva un gruppo per salvarlo.
+falcon|Fu il governo a imporre il suo ingresso, per rispettare criteri di pari opportunità. Falcon mal sopportò di essere stato scelto così.
+apocalypse|Non è entrato nel gruppo: lo ha creato. I suoi primi Cavalieri furono i figli avuti con Genesis.
+amadeus-cho|Entrò nei Champions nel periodo in cui era lui Hulk, uno dei tanti gruppi con cui collaborò allora.
+ms-marvel|È tra i giovani eroi che hanno dato vita al gruppo, di cui poi è diventata la leader.
+juggernaut|Fu portato nella nuova Confraternita dall'amico Black Tom. In realtà voleva tradirla e avvertire gli X-Men.
+magneto|È il fondatore: radunò mutanti potenti per la guerra che riteneva inevitabile, usando come base l'Asteroide M.
+sabretooth|Si unì a una Confraternita ricostituita, con cui attaccò Philadelphia e la scuola degli X-Men.
+blob|Prima rifiutò gli X-Men, che gli cancellarono la memoria. Quando un colpo alla testa gliela restituì, si alleò con Magneto per vendicarsi.
+toad|Magneto lo giudicò abbastanza forte e lo reclutò tra i primissimi membri.
+mystique|Creò una propria Confraternita, riprendendo il nome di quella fondata da Magneto.
+pyro|Incontrò Mystica in circostanze mai chiarite ed entrò nella sua nuova Confraternita.
+destiny|Ha fondato la nuova Confraternita insieme a Mystica, sua compagna di vita.
+beyonder|Non è un vero gruppo: rientra tra le entità cosmiche per origine. Fu creato e fatto crescere dagli altri Beyonders in un universo a parte.
+living-tribunal|Non è entrato in un gruppo: è una delle grandi entità cosmiche e ha il compito di giudicare e tenere in equilibrio il Multiverso.
+one-above-all|Non è entrato in un gruppo: sta al di sopra di tutte le entità cosmiche ed è considerato l'origine di ogni forma di vita.
+galactus|Era Galan, un mortale del pianeta Taa, nell'universo precedente. Sopravvisse alla fine del suo cosmo e rinacque in questo come entità cosmica.
+watcher|Appartiene per nascita agli Osservatori, antica razza aliena che studia l'universo. A lui è stata affidata la Terra.
+ego|Non è entrato in un gruppo: è un pianeta vivente, e per questo rientra tra le entità cosmiche.
+eternity|Non è entrata in un gruppo: è nata con il Big Bang insieme alla sorella Infinito e incarna l'universo.
+death|Non è entrata in un gruppo: è comparsa con il Big Bang insieme a Eternità e Infinito.
+molecule-man|Owen Reece era un uomo comune. I Beyonders lo resero una singolarità, uguale in ogni realtà e capace di distruggere il proprio universo.
+captain-marvell|È un guerriero Kree, non un'entità. Rientra tra gli esseri cosmici per i poteri ricevuti e per il legame psichico con Rick Jones.
+silver-surfer|Hulk, Namor e Doctor Strange lo cercarono già per la prima missione, ma era ferito. Si unì a loro poco dopo, quando lo liberarono da un controllo mentale.
+namor|È tra i fondatori: durante uno dei suoi esili da Atlantide contribuì a creare un gruppo abbastanza libero da non limitarlo.
+doctor-strange|È tra i fondatori: riunì Hulk e Namor contro lo stregone Yandroth, e l'alleanza occasionale diventò duratura.
+hellcat|Tornata sulla Terra conobbe i Difensori e preferì la loro offerta a quella degli Avengers.
+valkyrie|Entrò dopo la battaglia dei Difensori contro Casiolena e rimase fino allo scioglimento del gruppo.
+daredevil|?Risulta tra i membri occasionali, ma Marvel Database non racconta un ingresso preciso.
+jessica-jones|?Fa parte della squadra che affronta Diamondback con Luke Cage, ma Marvel Database non descrive il momento dell'ingresso.
+captain-britain|È tra i fondatori: quando credette morti gli X-Men, compresa la sorella Betsy, creò il gruppo per portarne avanti l'eredità.
+rachel-summers|È tra i fondatori: fuggita dal Mojoverso, arrivò a Londra inseguita dai Warwolves. Gli eroi accorsi restarono uniti e il nome del gruppo fu una sua idea.
+psylocke|Ricreò lei Excalibur quando divenne Capitan Bretagna, per fare da ponte tra Regno Unito, Krakoa e Otherworld.
+franklin-richards|Fa parte della famiglia dalla nascita: è figlio di Reed e Sue. Il parto fu così rischioso che il padre dovette cercare una cura nella Zona Negativa.
+valeria-richards|Fa parte della famiglia dalla nascita: è la figlia di Reed e Sue. Creduta morta durante la gravidanza, fu salvata di nascosto dal fratello Franklin.
+thing|È tra i fondatori: pilotava il razzo di Reed, pur avendo avvertito che la schermatura non bastava. I raggi cosmici lo trasformarono.
+mister-fantastic|È il fondatore: progettò il razzo e volle partire prima che il governo lo fermasse. Dopo l'incidente propose di usare i poteri per aiutare gli altri.
+invisible-woman|È tra i fondatori: partì con il fidanzato Reed nel volo che espose tutti ai raggi cosmici.
+human-torch|È tra i fondatori: salì sul razzo con la sorella Sue e tornò dal volo capace di incendiarsi.
+wiccan|È tra i fondatori: fu tra i primi ragazzi riuniti per raccogliere l'eredità degli Avengers. Entrò con il fidanzato Teddy.
+america-chavez|Loki cercò di metterla contro Wiccan. Lei scelse invece di proteggerlo e si unì ai ragazzi nella fuga da Madre.
+hulkling|È tra i fondatori: Teddy entrò insieme a Wiccan e prese allora il nome di Hulkling.
+speed|Aiutò la squadra a salvare Hulkling da Skrull e Kree, poi entrò ufficialmente come Speed.
+kate-bishop|Rintracciò i Giovani Vendicatori nelle rovine della villa degli Avengers con Cassie Lang e si invitò da sola.
+adam-warlock|Fu tra i membri della formazione di Star-Lord. Mise una condizione: i Guardiani non dovevano rispondere a nessuno.
+groot|Star-Lord lo arruolò in prigione, con Rocket, per una missione contro i Phalanx. All'inizio dei Guardiani stava ancora ricrescendo.
+drax|Entrò nella prima formazione di Star-Lord. In seguito scoprì che Mantis aveva influenzato le loro menti per convincerli.
+gamora|Liberata dal controllo dei Phalanx e senza più uno scopo, si unì ai Guardiani per fare qualcosa di buono.
+nebula|Si unì ai Guardiani contro Thanos, che la squadra non poteva affrontare da sola, e poi rimase in cerca di redenzione.
+cosmo|È il capo della sicurezza di Knowhere. Entrò nell'orbita del gruppo quando i Guardiani scelsero la stazione come base.
+mantis|Fu tra i fondatori: aiutò Star-Lord a formare la squadra spingendo in segreto gli altri ad accettare con i suoi poteri mentali.
+moondragon|Arrivò con Drax e Phyla-Vell quando tornarono nella squadra. Dopo la presunta morte di Phyla scelse di combattere in prima linea.
+phyla-vell|Era Quasar quando si unì alla prima formazione di Star-Lord, per proteggere l'universo in modo permanente.
+star-lord|È il fondatore: dopo le guerre contro Ultron e i Phalanx volle una squadra pronta a prevenire le minacce, invece di inseguirle.
+yondu|È tra i fondatori della squadra originale, quella del futuro: quattro superstiti si unirono contro l'invasione dei Badoon.
+rocket-raccoon|Era in prigione con Groot quando Star-Lord li scelse per una missione suicida contro i Phalanx. Da quel gruppo nacquero i Guardiani.
+elektra|Dopo l'addestramento con Stick passò alla Mano, l'ordine rivale, per dimostrare quanto valeva.
+sebastian-shaw|Fu invitato nel Club, di cui aveva fatto parte anche il padre. Eliminò poi il leader Buckman e prese il potere come Re Nero.
+iron-fist|È tra i fondatori: conobbe Luke Cage in uno scontro nato da un ricatto, gli credette e lo aiutò. Poi si misero in società.
+misty-knight|Collaborava spesso con Luke Cage e Iron Fist come investigatrice. Durante la guerra tra supereroi le fu chiesto di rifondare il gruppo.
+colleen-wing|Affiancava già Luke Cage e Iron Fist con la socia Misty Knight. Le due furono poi chiamate a rifondare il gruppo.
+luke-cage|È tra i fondatori: già eroe a pagamento per conto proprio, scelse di mettersi in società con Iron Fist.
+red-skull|Contribuì alla nascita dell'Hydra: mandò in Giappone il barone Strucker, che la fondò con Ryuji Hiraoka.
+arnim-zola|Fu il barone Strucker a invitarlo a partecipare alla creazione dell'Hydra.
+crossbones|Evaso di prigione, fu ingaggiato dall'Hydra per un attentato a New York. Tradito, ruppe con l'organizzazione, ma in seguito tornò a farne parte.
+black-bolt|È nato nella famiglia reale. I genitori lo esposero alle nebbie terrigene prima ancora della nascita, e poi divenne re.
+lockjaw|Nacque dagli esperimenti degli Inumani sui cani e da allora protegge la famiglia reale.
+medusa|È nata nella famiglia reale: è cugina di Black Bolt, di cui divenne la regina.
+maximus|È nato nella famiglia reale: è il fratello minore di Black Bolt, a cui ha più volte tolto il trono.
+crystal|È nata nella famiglia reale: è la sorella minore di Medusa e cugina di Black Bolt.
+gorgon|È nato nella famiglia reale: è figlio di Korath e Milena e cugino di Black Bolt.
+karnak|È nato nella famiglia reale: è figlio di Mander e Azur e cugino di Black Bolt.
+klaw|Fu liberato di prigione da Crimson Cowl, cioè Ultron, che lo invitò nella seconda formazione.
+absorbing-man|Lo contattò il barone Zemo, con la compagna Titania, mentre formava la quarta versione del gruppo.
+baron-zemo|Ricreò lui la squadra fondata dal padre e la guidò alla conquista della villa degli Avengers.
+ghost-rider|Johnny Blaze si unì ai Figli di Mezzanotte per fermare Lilith, la madre dei demoni.
+blade|Entrò con i Nightstalkers, il gruppo riunito da Doctor Strange. Le squadre dell'occulto si allearono poi contro Lilith.
+moon-knight|?Risulta tra i membri, ma Marvel Database non racconta come sia entrato.
+danny-ketch|Combatté con Johnny Blaze contro Lilith e Zarathos: da quell'alleanza nacque il gruppo.
+morbius|Collaborò con la squadra nella guerra contro Lilith e Zarathos. Dopo la vittoria entrò ufficialmente e ne ricevette il marchio.
+nova|Fu scelto a caso da Rhomann Dey, ultimo centurione di Xandar. In punto di morte, l'alieno gli trasmise potere e missione.
+sunspot|Fu tra i primi allievi reclutati dal Professor X, che gli insegnò a controllare i poteri.
+cannonball|Era finito a lavorare per Donald Pierce, nemico di Xavier. Il Professore vide il buono in lui e lo invitò a entrare.
+magik|Tornata dal Limbo con poteri magici, fu accolta nella scuola di Xavier e si unì al gruppo come Magik.
+danielle-moonstar|Aiutò Xavier e altri giovani mutanti a sconfiggere Donald Pierce. Da quel gruppo nacquero i Nuovi Mutanti.
+wolfsbane|Fu tra i primi allievi della scuola di Xavier e lì imparò a gestire la sua trasformazione.
+nick-fury|Secondo la versione classica fu Tony Stark a reclutarlo. Divenne direttore e portò con sé diversi compagni degli Howling Commandos.
+mockingbird|Lavorava come scienziata a un progetto sul siero del supersoldato finanziato dall'agenzia, che la addestrò come spia con il nome di Agente 19.
+quake|L'agenzia la prese in custodia quando i poteri si manifestarono. Nick Fury le rivelò chi era suo padre e le offrì addestramento in cambio di lealtà.
+maria-hill|Entrò ancora giovane, dopo il servizio nei Marines.
+sharon-carter|Cresciuta con i racconti delle imprese di Peggy Carter, decise di diventare agente. Il suo nome in codice era Agente 13.
+phil-coulson|Dopo un'avventura al fianco degli Avengers e dell'agenzia, fu arruolato insieme a Nick Fury Jr.
+knull|Non è entrato nel gruppo: è il dio che ha creato i simbionti. Le sue creature si ribellarono e lo imprigionarono.
+carnage|Cletus Kasady era in cella con Eddie Brock. Quando il simbionte Venom tornò a liberare Brock, lasciò una prole che si legò a Kasady.
+toxin|Il simbionte nacque da Carnage, che cercò di eliminarlo. Venom gli trovò un ospite: il poliziotto Patrick Mulligan.
+venom|Il simbionte, respinto da Spider-Man, trovò Eddie Brock in una chiesa. Si legò a lui, attratto dallo stesso odio.
+sandman|È tra i fondatori: rispose alla chiamata del Dottor Octopus per vendicarsi di Spider-Man.
+green-goblin|?Marvel Database lo collega ai Sinistri Dodici, il gruppo più ampio che organizzò dal carcere. Non racconta un suo ingresso nei Sei.
+doctor-octopus|È il fondatore: riunì altri cinque nemici di Spider-Man per eliminarlo insieme.
+rhino|Non era nella prima formazione. Entrò in una successiva del Dottor Octopus e lo aiutò a rubare tecnologia dal Baxter Building.
+electro|È tra i fondatori: fece parte della prima formazione del Dottor Octopus e poi di molte altre.
+shocker|Fu reclutato da Boomerang in una formazione ridotta, con Speed Demon, Beetle e Overdrive.
+mysterio|È tra i fondatori: fu reclutato dal Dottor Octopus per la prima formazione.
+lizard|Entrò in una formazione del Dottor Octopus dopo essere stato separato da Curt Connors e diventato una creatura indipendente.
+kraven|È tra i fondatori: fece parte della prima formazione del Dottor Octopus.
+vulture|È tra i fondatori: si unì al Dottor Octopus dopo essere stato battuto due volte da Spider-Man.
+red-hulk|Più che entrare, ne ha guidata una versione propria. La fonte lo ricorda come comandante, senza altri dettagli.
+moonstone|È tra i fondatori: come Meteorite finse di essere un'eroina nel piano di Zemo. Smascherata, restò quando la squadra diventò davvero eroica.
+songbird|È tra i fondatori: Zemo la fece curare e le diede una nuova identità per il suo piano. Lei preferì diventare un'eroina e gli si ribellò.
+yelena-belova|Norman Osborn credette di reclutarla come leader, ma al suo posto c'era Natasha Romanoff. La vera Yelena entrò più tardi, in un'altra formazione.
+taskmaster|Dopo la grazia presidenziale fu per breve tempo uno dei detenuti affidati ai Thunderbolts. Tornò poi in formazioni successive.
+black-panther|È nato nella famiglia reale. Ereditò il trono e il ruolo di Pantera Nera dopo che Klaw uccise suo padre T'Chaka.
+shuri|È nata nella famiglia reale: è la sorella minore di T'Challa e fin da piccola voleva diventare Pantera Nera.
+killmonger|È nato in Wakanda, ma ne fu portato via da bambino dopo l'uccisione della famiglia. Tornò da adulto per vendicarsi del trono.
+mbaku|È nato in Wakanda, nel villaggio dei Jabari. Riportò in vita il culto proibito del Gorilla Bianco e sfidò T'Challa.
+okoye|Fu scelta da giovanissima nella sua tribù per entrare nelle Dora Milaje, le guardie del corpo del re.
+polaris|Stanca di nascondersi sull'isola di Muir, accettò l'invito di Valerie Cooper nella squadra del governo, dove ritrovò Havok.
+havok|Entrò con Polaris nella seconda formazione, quella finanziata dal governo.
+multiple-man|Viveva sull'isola di Muir. Dopo la sconfitta del Re delle Ombre, che lo aveva posseduto, entrò nella squadra del governo.
+cable|È il fondatore: trasformò i Nuovi Mutanti in una squadra d'azione adatta alla guerra che prevedeva.
+x-23|Fu inserita nella nuova formazione segreta che Ciclope aveva ordinato a Wolverine di creare.
+domino|Cable la chiamò quando la squadra aveva perso diversi membri. All'inizio, però, al suo posto si era infiltrata Copycat.
+deadpool|Si unì alla squadra segreta di Wolverine e Arcangelo, che eliminava le minacce ai mutanti senza farlo sapere a nessuno.
+warpath|Entrò nei Nuovi Mutanti quando Cable li stava trasformando in X-Force, e fu poi nella formazione guidata da Wolverine.
+colossus|Il Professor X lo contattò in Russia, dopo che aveva salvato la sorella da un trattore, per liberare gli X-Men prigionieri di Krakoa.
+wolverine|Era un agente canadese del Dipartimento H. Si dimise per seguire il Professor X nella squadra diretta a Krakoa.
+iceman|Xavier mandò Ciclope a cercarlo quando i suoi poteri erano ormai scoperti. Accettò l'invito e fu tra i cinque originali.
+emma-frost|?Era una nemica degli X-Men e poi si avvicinò a Xavier come insegnante. La scheda consultata non chiarisce il momento dell'ingresso.
+beast|La sua intelligenza e le doti atletiche attirarono Xavier, che lo invitò nella scuola. Fu tra i cinque originali.
+jean-grey|Era già seguita da Xavier, che la aiutava con i poteri mentali. Entrò come Marvel Girl e completò il gruppo originale.
+storm|Il Professor X la reclutò in Africa per salvare la squadra originale, prigioniera dell'isola vivente Krakoa.
+rogue|Era una nemica: chiese aiuto a Xavier perché non reggeva la mente assorbita da Carol Danvers. Lui l'accolse contro il parere della squadra.
+hope-summers|Cresciuta nel futuro da Cable per proteggerla, decise di tornare nel presente e unirsi agli X-Men.
+cyclops|Fu il primo degli X-Men: Xavier lo trovò quando i suoi raggi divennero incontrollabili e lo tolse dalle mani del criminale Jack Winters.
+professor-x|È il fondatore: aprì una scuola per insegnare ai giovani mutanti a usare i poteri e formò con loro la squadra.
+bishop|Arrivò dal futuro inseguendo il criminale Fitzroy. Ammirava gli X-Men da bambino e restò con loro, nonostante i sospetti su Gambit.
+banshee|Xavier lo invitò nella squadra internazionale formata per salvare gli X-Men da Krakoa.
+dazzler|Aveva già rifiutato gli X-Men. Dopo essere stata posseduta da Malice accettò, a malincuore, per essere al sicuro dai Marauder.
+longshot|Gli X-Men lo trovarono senza memoria nella Stanza del Pericolo. Affrontò con loro Mojo e rimase.
+jubilee|Le eroine degli X-Men la salvarono in un centro commerciale. Le seguì di nascosto attraverso un portale fino alla base in Australia, poi salvò Wolverine.
+shadowcat|Xavier e la Regina Bianca volevano entrambi reclutarla. Quando il Club Infernale catturò gli X-Men, Kitty aiutò a liberarli e scelse loro.
+gambit|Aiutò Tempesta quando era tornata bambina. Ripresa la sua età, fu lei a garantire per lui.
+nightcrawler|Xavier lo salvò da una folla che voleva linciarlo e gli offrì un posto nella squadra diretta a Krakoa.
+forge|Creò l'arma che tolse i poteri a Tempesta. Dopo aver combattuto con gli X-Men contro l'Avversario, si unì al gruppo.
+angel|Agiva già da eroe solitario quando Xavier lo notò. Dopo le prime diffidenze fu il terzo a entrare.

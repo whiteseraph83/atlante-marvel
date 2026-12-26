@@ -1,0 +1,32 @@
+# codice|descrizione originale
+avengers|La squadra simbolo della Terra, nata per affrontare le minacce che nessun eroe può fermare da solo.
+xmen|Mutanti addestrati da Charles Xavier che proteggono un mondo che spesso li teme e li odia.
+guardiani|Fuorilegge e reietti dello spazio che finiscono per salvare la galassia, quasi controvoglia.
+f4|Una famiglia di esploratori e scienziati trasformata dai raggi cosmici durante un viaggio nello spazio.
+difensori|Alleanza informale di eroi solitari che si riuniscono quando la minaccia è mistica o fuori dagli schemi.
+thunderbolts|Criminali ed ex criminali impiegati in missioni rischiose, in cerca di riscatto o di un tornaconto.
+shield|Agenzia di spionaggio e sicurezza che sorveglia le minacce sovrumane, terrestri e aliene.
+newavengers|Formazione nata dopo lo scioglimento degli Avengers, più vicina alla strada e spesso in contrasto con le autorità.
+giovani|Adolescenti che raccolgono l'eredità degli Avengers senza aspettare il permesso degli adulti.
+illuminati|Consiglio segreto delle menti più influenti, che decide il destino del mondo senza informare nessuno.
+xforce|Il braccio più duro dei mutanti: colpisce per primo e fa il lavoro che gli X-Men non vogliono fare.
+xfactor|Squadra mutante dalle molte vite: prima eroi sotto copertura, poi agenti del governo, infine investigatori.
+nuovimutanti|Giovani allievi di Xavier che imparano a usare i propri poteri e a crescere in fretta.
+excalibur|Eroi con base in Gran Bretagna, alle prese con magia, leggende arturiane e realtà alternative.
+confraternita|Mutanti convinti che la convivenza con gli umani sia impossibile e pronti a imporsi con la forza.
+hellfire|Circolo esclusivo di ricchi e potenti che dietro le feste nasconde intrighi e sete di dominio.
+cavalieri|I quattro guerrieri che Apocalisse sceglie e trasforma per diffondere la sua legge del più forte.
+inumani|La famiglia reale di un popolo modificato dai Kree, che ottiene i poteri dalle nebbie terrigene.
+asgard|Dèi, guerrieri e creature del regno nordico e dei mondi che lo circondano.
+wakanda|Nazione africana tecnologicamente avanzatissima, ricca di vibranio e guidata dalla Pantera Nera.
+heroesforhire|Eroi di strada che offrono protezione e indagini a pagamento, con un occhio di riguardo per chi non può permettersele.
+mezzanotte|Cacciatori dell'occulto riuniti contro demoni, vampiri e forze infernali.
+champions|Giovani eroi che vogliono cambiare il mondo aiutando le persone, non solo battendo i cattivi.
+nova|Corpo di pace intergalattico che trae i suoi poteri da un'unica, immensa fonte di energia.
+cosmici|Esseri che incarnano o custodiscono le forze fondamentali dell'universo.
+simbionti|Creature aliene che si legano a un ospite, ne amplificano la forza e ne influenzano la mente.
+sinistri6|I peggiori nemici di Spider-Man uniti dallo stesso obiettivo: eliminarlo.
+maestri|Coalizione di criminali nata per contrapporsi agli Avengers, più volte sciolta e ricostruita.
+hydra|Organizzazione segreta e totalitaria che si infiltra nei governi per conquistare il mondo.
+aim|Rete di scienziati senza scrupoli che sviluppa armi e tecnologie avanzate per conquistare il potere.
+hand|Antico ordine di ninja dediti alla magia oscura, capaci di riportare in vita i propri guerrieri.

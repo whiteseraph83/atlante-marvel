@@ -1,0 +1,28 @@
+# team|personaggi per cui il team è secondario ma stabile. Le altre appartenenze di Marvel Database sono occasionali e non vengono mostrate.
+avengers|namor red-hulk doctor-strange wolverine jane-foster sunspot cannonball mantis beast moondragon black-panther blade mockingbird hellcat crystal ms-marvel luke-cage miles-morales
+xmen|magneto cable rachel-summers cannonball x-23 magik psylocke polaris havok firestar warpath
+guardiani|hercules nova thing shadowcat
+f4|she-hulk medusa crystal
+difensori|hulk clea iceman beast angel moondragon iron-fist luke-cage betty-ross
+thunderbolts|hawkeye luke-cage green-goblin bullseye baron-zemo juggernaut man-thing winter-soldier crossbones
+shield|iron-man quasar spider-woman black-widow peggy-carter
+newavengers|sentry iron-man thing doctor-strange captain-marvel wolverine iron-fist spider-man spider-woman winter-soldier mockingbird captain-america daredevil hawkeye echo luke-cage jessica-jones
+illuminati|iron-man namor doctor-strange black-bolt mister-fantastic professor-x black-panther beast captain-america
+xforce|wolverine cannonball sunspot psylocke danielle-moonstar wolfsbane angel hope-summers storm bishop colossus forge
+xfactor|cyclops jean-grey beast iceman angel quicksilver forge mystique sabretooth wolfsbane longshot
+nuovimutanti|professor-x cable warpath
+excalibur|nightcrawler shadowcat colossus wolfsbane rogue gambit jubilee juggernaut dazzler
+confraternita|scarlet-witch quicksilver rogue
+hellfire|emma-frost magneto sunspot shadowcat
+cavalieri|angel wolverine hulk polaris gambit
+asgard|thor valkyrie
+wakanda|storm
+heroesforhire|hercules ant-man shang-chi black-cat
+mezzanotte|doctor-strange
+champions|cyclops miles-morales
+cosmici|magus silver-surfer adam-warlock
+sinistri6|venom
+maestri|ultron executioner enchantress moonstone songbird mbaku
+hydra|baron-zemo spider-woman
+aim|sunspot
+hand|daredevil kingpin psylocke punisher

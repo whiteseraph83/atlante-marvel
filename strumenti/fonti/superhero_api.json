@@ -1,0 +1,1258 @@
+{
+"spider-man": {
+"intelligence": 90,
+"strength": 55,
+"speed": 67,
+"durability": 75,
+"power": 74,
+"combat": 85
+},
+"spider-gwen": {
+"intelligence": 75,
+"strength": 55,
+"speed": 63,
+"durability": 70,
+"power": 66,
+"combat": 70
+},
+"black-cat": {
+"intelligence": 75,
+"strength": 16,
+"speed": 33,
+"durability": 10,
+"power": 23,
+"combat": 70
+},
+"silk": {
+"intelligence": 75,
+"strength": 48,
+"speed": 71,
+"durability": 70,
+"power": 71,
+"combat": 65
+},
+"spider-woman": {
+"intelligence": 56,
+"strength": 42,
+"speed": 42,
+"durability": 60,
+"power": 68,
+"combat": 70
+},
+"scarlet-spider": {
+"intelligence": 88,
+"strength": 55,
+"speed": 60,
+"durability": 40,
+"power": 37,
+"combat": 56
+},
+"carnage": {
+"intelligence": 63,
+"strength": 63,
+"speed": 70,
+"durability": 84,
+"power": 88,
+"combat": 90
+},
+"toxin": {
+"intelligence": 56,
+"strength": 73,
+"speed": 70,
+"durability": 84,
+"power": 82,
+"combat": 70
+},
+"shriek": {
+"intelligence": 50,
+"strength": 10,
+"speed": 23,
+"durability": 28,
+"power": 45,
+"combat": 42
+},
+"green-goblin": {
+"intelligence": 100,
+"strength": 48,
+"speed": 38,
+"durability": 60,
+"power": 48,
+"combat": 50
+},
+"harry-osborn": {
+"intelligence": 75,
+"strength": 55,
+"speed": 37,
+"durability": 50,
+"power": 44,
+"combat": 26
+},
+"doctor-octopus": {
+"intelligence": 94,
+"strength": 48,
+"speed": 33,
+"durability": 40,
+"power": 53,
+"combat": 65
+},
+"vulture": {
+"intelligence": 75,
+"strength": 22,
+"speed": 42,
+"durability": 25,
+"power": 26,
+"combat": 30
+},
+"electro": {
+"intelligence": 69,
+"strength": 10,
+"speed": 50,
+"durability": 56,
+"power": 67,
+"combat": 64
+},
+"sandman": {
+"intelligence": 44,
+"strength": 75,
+"speed": 46,
+"durability": 90,
+"power": 100,
+"combat": 60
+},
+"mysterio": {
+"intelligence": 81,
+"strength": 10,
+"speed": 17,
+"durability": 40,
+"power": 82,
+"combat": 70
+},
+"kraven": {
+"intelligence": 63,
+"strength": 32,
+"speed": 35,
+"durability": 42,
+"power": 25,
+"combat": 85
+},
+"lizard": {
+"intelligence": 50,
+"strength": 51,
+"speed": 27,
+"durability": 70,
+"power": 63,
+"combat": 56
+},
+"rhino": {
+"intelligence": 25,
+"strength": 80,
+"speed": 43,
+"durability": 90,
+"power": 36,
+"combat": 85
+},
+"shocker": {
+"intelligence": 63,
+"strength": 10,
+"speed": 23,
+"durability": 70,
+"power": 79,
+"combat": 56
+},
+"morlun": {
+"intelligence": 63,
+"strength": 60,
+"speed": 35,
+"durability": 42,
+"power": 74,
+"combat": 56
+},
+"iron-man": {
+"intelligence": 100,
+"strength": 85,
+"speed": 58,
+"durability": 85,
+"power": 100,
+"combat": 64
+},
+"war-machine": {
+"intelligence": 63,
+"strength": 80,
+"speed": 63,
+"durability": 100,
+"power": 100,
+"combat": 85
+},
+"iron-monger": {
+"intelligence": 88,
+"strength": 63,
+"speed": 25,
+"durability": 90,
+"power": 57,
+"combat": 56
+},
+"mandarin": {
+"intelligence": 100,
+"strength": 28,
+"speed": 23,
+"durability": 28,
+"power": 100,
+"combat": 95
+},
+"captain-america": {
+"intelligence": 69,
+"strength": 19,
+"speed": 38,
+"durability": 55,
+"power": 60,
+"combat": 100
+},
+"winter-soldier": {
+"intelligence": 56,
+"strength": 32,
+"speed": 35,
+"durability": 65,
+"power": 60,
+"combat": 84
+},
+"falcon": {
+"intelligence": 38,
+"strength": 13,
+"speed": 50,
+"durability": 28,
+"power": 22,
+"combat": 64
+},
+"red-skull": {
+"intelligence": 75,
+"strength": 10,
+"speed": 12,
+"durability": 14,
+"power": 19,
+"combat": 80
+},
+"loki": {
+"intelligence": 88,
+"strength": 63,
+"speed": 46,
+"durability": 85,
+"power": 100,
+"combat": 60
+},
+"odin": {
+"intelligence": 100,
+"strength": 83,
+"speed": 67,
+"durability": 95,
+"power": 100,
+"combat": 90
+},
+"hela": {
+"intelligence": 63,
+"strength": 100,
+"speed": 46,
+"durability": 100,
+"power": 100,
+"combat": 45
+},
+"sif": {
+"intelligence": 63,
+"strength": 90,
+"speed": 67,
+"durability": 80,
+"power": 100,
+"combat": 70
+},
+"beta-ray-bill": {
+"intelligence": 63,
+"strength": 80,
+"speed": 35,
+"durability": 95,
+"power": 100,
+"combat": 84
+},
+"hercules": {
+"intelligence": 63,
+"strength": 100,
+"speed": 46,
+"durability": 85,
+"power": 89,
+"combat": 100
+},
+"ares": {
+"intelligence": 75,
+"strength": 82,
+"speed": 35,
+"durability": 80,
+"power": 84,
+"combat": 101
+},
+"hulk": {
+"intelligence": 88,
+"strength": 100,
+"speed": 63,
+"durability": 100,
+"power": 98,
+"combat": 85
+},
+"she-hulk": {
+"intelligence": 81,
+"strength": 100,
+"speed": 42,
+"durability": 100,
+"power": 40,
+"combat": 70
+},
+"red-hulk": {
+"intelligence": 50,
+"strength": 100,
+"speed": 47,
+"durability": 85,
+"power": 82,
+"combat": 75
+},
+"abomination": {
+"intelligence": 63,
+"strength": 80,
+"speed": 53,
+"durability": 90,
+"power": 62,
+"combat": 95
+},
+"leader": {
+"intelligence": 100,
+"strength": 10,
+"speed": 12,
+"durability": 14,
+"power": 59,
+"combat": 42
+},
+"skaar": {
+"intelligence": 50,
+"strength": 85,
+"speed": 27,
+"durability": 90,
+"power": 69,
+"combat": 85
+},
+"doc-samson": {
+"intelligence": 75,
+"strength": 80,
+"speed": 33,
+"durability": 80,
+"power": 36,
+"combat": 70
+},
+"black-widow": {
+"intelligence": 75,
+"strength": 13,
+"speed": 33,
+"durability": 30,
+"power": 36,
+"combat": 100
+},
+"kate-bishop": {
+"intelligence": 50,
+"strength": 6,
+"speed": 8,
+"durability": 10,
+"power": 24,
+"combat": 50
+},
+"mockingbird": {
+"intelligence": 75,
+"strength": 31,
+"speed": 38,
+"durability": 20,
+"power": 48,
+"combat": 95
+},
+"nick-fury": {
+"intelligence": 75,
+"strength": 11,
+"speed": 23,
+"durability": 42,
+"power": 25,
+"combat": 100
+},
+"ant-man": {
+"intelligence": 75,
+"strength": 18,
+"speed": 17,
+"durability": 40,
+"power": 53,
+"combat": 30
+},
+"wasp": {
+"intelligence": 63,
+"strength": 17,
+"speed": 58,
+"durability": 52,
+"power": 29,
+"combat": 42
+},
+"ultron": {
+"intelligence": 88,
+"strength": 83,
+"speed": 42,
+"durability": 100,
+"power": 100,
+"combat": 64
+},
+"scarlet-witch": {
+"intelligence": 100,
+"strength": 10,
+"speed": 29,
+"durability": 70,
+"power": 100,
+"combat": 80
+},
+"quicksilver": {
+"intelligence": 63,
+"strength": 28,
+"speed": 100,
+"durability": 60,
+"power": 81,
+"combat": 56
+},
+"wonder-man": {
+"intelligence": 75,
+"strength": 100,
+"speed": 53,
+"durability": 90,
+"power": 64,
+"combat": 64
+},
+"black-panther": {
+"intelligence": 88,
+"strength": 16,
+"speed": 30,
+"durability": 60,
+"power": 41,
+"combat": 100
+},
+"klaw": {
+"intelligence": 63,
+"strength": 38,
+"speed": 33,
+"durability": 100,
+"power": 62,
+"combat": 60
+},
+"doctor-strange": {
+"intelligence": 100,
+"strength": 10,
+"speed": 12,
+"durability": 84,
+"power": 100,
+"combat": 60
+},
+"dormammu": {
+"intelligence": 88,
+"strength": 95,
+"speed": 83,
+"durability": 100,
+"power": 100,
+"combat": 80
+},
+"mephisto": {
+"intelligence": 88,
+"strength": 85,
+"speed": 35,
+"durability": 95,
+"power": 100,
+"combat": 42
+},
+"ghost-rider": {
+"intelligence": 50,
+"strength": 55,
+"speed": 25,
+"durability": 100,
+"power": 100,
+"combat": 60
+},
+"blade": {
+"intelligence": 63,
+"strength": 28,
+"speed": 38,
+"durability": 50,
+"power": 40,
+"combat": 90
+},
+"man-thing": {
+"intelligence": 50,
+"strength": 32,
+"speed": 8,
+"durability": 100,
+"power": 100,
+"combat": 40
+},
+"moon-knight": {
+"intelligence": 50,
+"strength": 36,
+"speed": 23,
+"durability": 42,
+"power": 28,
+"combat": 75
+},
+"daredevil": {
+"intelligence": 75,
+"strength": 13,
+"speed": 25,
+"durability": 35,
+"power": 61,
+"combat": 100
+},
+"elektra": {
+"intelligence": 63,
+"strength": 11,
+"speed": 30,
+"durability": 28,
+"power": 59,
+"combat": 100
+},
+"kingpin": {
+"intelligence": 75,
+"strength": 18,
+"speed": 25,
+"durability": 40,
+"power": 13,
+"combat": 70
+},
+"bullseye": {
+"intelligence": 50,
+"strength": 11,
+"speed": 25,
+"durability": 70,
+"power": 20,
+"combat": 70
+},
+"punisher": {
+"intelligence": 69,
+"strength": 16,
+"speed": 21,
+"durability": 45,
+"power": 42,
+"combat": 100
+},
+"iron-fist": {
+"intelligence": 75,
+"strength": 55,
+"speed": 33,
+"durability": 50,
+"power": 95,
+"combat": 100
+},
+"purple-man": {
+"intelligence": 56,
+"strength": 10,
+"speed": 8,
+"durability": 30,
+"power": 92,
+"combat": 10
+},
+"shang-chi": {
+"intelligence": 63,
+"strength": 12,
+"speed": 30,
+"durability": 50,
+"power": 29,
+"combat": 100
+},
+"mister-fantastic": {
+"intelligence": 100,
+"strength": 10,
+"speed": 18,
+"durability": 70,
+"power": 33,
+"combat": 64
+},
+"invisible-woman": {
+"intelligence": 88,
+"strength": 10,
+"speed": 27,
+"durability": 85,
+"power": 93,
+"combat": 56
+},
+"human-torch": {
+"intelligence": 63,
+"strength": 11,
+"speed": 63,
+"durability": 70,
+"power": 87,
+"combat": 42
+},
+"thing": {
+"intelligence": 75,
+"strength": 84,
+"speed": 21,
+"durability": 100,
+"power": 38,
+"combat": 80
+},
+"franklin-richards": {
+"intelligence": 63,
+"strength": 80,
+"speed": 50,
+"durability": 60,
+"power": 100,
+"combat": 50
+},
+"doctor-doom": {
+"intelligence": 100,
+"strength": 32,
+"speed": 20,
+"durability": 100,
+"power": 100,
+"combat": 84
+},
+"silver-surfer": {
+"intelligence": 56,
+"strength": 100,
+"speed": 100,
+"durability": 90,
+"power": 100,
+"combat": 32
+},
+"galactus": {
+"intelligence": 100,
+"strength": 100,
+"speed": 83,
+"durability": 100,
+"power": 100,
+"combat": 50
+},
+"namor": {
+"intelligence": 69,
+"strength": 95,
+"speed": 58,
+"durability": 70,
+"power": 73,
+"combat": 85
+},
+"black-bolt": {
+"intelligence": 75,
+"strength": 67,
+"speed": 100,
+"durability": 84,
+"power": 100,
+"combat": 56
+},
+"medusa": {
+"intelligence": 75,
+"strength": 34,
+"speed": 35,
+"durability": 70,
+"power": 37,
+"combat": 56
+},
+"crystal": {
+"intelligence": 63,
+"strength": 16,
+"speed": 12,
+"durability": 14,
+"power": 61,
+"combat": 56
+},
+"star-lord": {
+"intelligence": 69,
+"strength": 20,
+"speed": 33,
+"durability": 50,
+"power": 25,
+"combat": 70
+},
+"gamora": {
+"intelligence": 75,
+"strength": 85,
+"speed": 42,
+"durability": 85,
+"power": 53,
+"combat": 100
+},
+"drax": {
+"intelligence": 56,
+"strength": 80,
+"speed": 25,
+"durability": 85,
+"power": 46,
+"combat": 65
+},
+"rocket-raccoon": {
+"intelligence": 50,
+"strength": 5,
+"speed": 23,
+"durability": 28,
+"power": 28,
+"combat": 64
+},
+"groot": {
+"intelligence": 75,
+"strength": 85,
+"speed": 33,
+"durability": 70,
+"power": 100,
+"combat": 64
+},
+"mantis": {
+"intelligence": 63,
+"strength": 8,
+"speed": 33,
+"durability": 80,
+"power": 100,
+"combat": 80
+},
+"nebula": {
+"intelligence": 63,
+"strength": 52,
+"speed": 13,
+"durability": 50,
+"power": 42,
+"combat": 60
+},
+"adam-warlock": {
+"intelligence": 88,
+"strength": 36,
+"speed": 79,
+"durability": 95,
+"power": 71,
+"combat": 95
+},
+"magus": {
+"intelligence": 88,
+"strength": 100,
+"speed": 70,
+"durability": 99,
+"power": 100,
+"combat": 74
+},
+"nova": {
+"intelligence": 100,
+"strength": 85,
+"speed": 75,
+"durability": 100,
+"power": 100,
+"combat": 80
+},
+"annihilus": {
+"intelligence": 75,
+"strength": 80,
+"speed": 47,
+"durability": 56,
+"power": 59,
+"combat": 64
+},
+"gladiator": {
+"intelligence": 50,
+"strength": 100,
+"speed": 100,
+"durability": 100,
+"power": 77,
+"combat": 70
+},
+"thanos": {
+"intelligence": 100,
+"strength": 100,
+"speed": 33,
+"durability": 100,
+"power": 100,
+"combat": 80
+},
+"living-tribunal": {
+"intelligence": 100,
+"strength": 100,
+"speed": 100,
+"durability": 100,
+"power": 100,
+"combat": 30
+},
+"one-above-all": {
+"intelligence": 100,
+"strength": 100,
+"speed": 100,
+"durability": 100,
+"power": 100,
+"combat": 100
+},
+"beyonder": {
+"intelligence": 100,
+"strength": 100,
+"speed": 100,
+"durability": 100,
+"power": 100,
+"combat": 84
+},
+"watcher": {
+"intelligence": 100,
+"strength": 80,
+"speed": 67,
+"durability": 89,
+"power": 100,
+"combat": 56
+},
+"ego": {
+"intelligence": 88,
+"strength": 80,
+"speed": 83,
+"durability": 99,
+"power": 71,
+"combat": 28
+},
+"sentry": {
+"intelligence": 75,
+"strength": 100,
+"speed": 100,
+"durability": 84,
+"power": 100,
+"combat": 40
+},
+"hyperion": {
+"intelligence": 88,
+"strength": 100,
+"speed": 100,
+"durability": 95,
+"power": 87,
+"combat": 80
+},
+"taskmaster": {
+"intelligence": 75,
+"strength": 12,
+"speed": 50,
+"durability": 20,
+"power": 63,
+"combat": 100
+},
+"modok": {
+"intelligence": 100,
+"strength": 18,
+"speed": 25,
+"durability": 25,
+"power": 79,
+"combat": 15
+},
+"moonstone": {
+"intelligence": 56,
+"strength": 67,
+"speed": 47,
+"durability": 52,
+"power": 74,
+"combat": 80
+},
+"songbird": {
+"intelligence": 75,
+"strength": 36,
+"speed": 27,
+"durability": 42,
+"power": 55,
+"combat": 56
+},
+"absorbing-man": {
+"intelligence": 38,
+"strength": 80,
+"speed": 25,
+"durability": 100,
+"power": 98,
+"combat": 64
+},
+"hellcat": {
+"intelligence": 63,
+"strength": 11,
+"speed": 33,
+"durability": 45,
+"power": 46,
+"combat": 70
+},
+"tigra": {
+"intelligence": 63,
+"strength": 32,
+"speed": 53,
+"durability": 38,
+"power": 33,
+"combat": 90
+},
+"professor-x": {
+"intelligence": 100,
+"strength": 8,
+"speed": 12,
+"durability": 14,
+"power": 100,
+"combat": 32
+},
+"magneto": {
+"intelligence": 88,
+"strength": 80,
+"speed": 27,
+"durability": 84,
+"power": 91,
+"combat": 80
+},
+"cyclops": {
+"intelligence": 75,
+"strength": 10,
+"speed": 23,
+"durability": 42,
+"power": 76,
+"combat": 80
+},
+"wolverine": {
+"intelligence": 63,
+"strength": 32,
+"speed": 50,
+"durability": 100,
+"power": 89,
+"combat": 100
+},
+"storm": {
+"intelligence": 75,
+"strength": 10,
+"speed": 47,
+"durability": 30,
+"power": 88,
+"combat": 75
+},
+"beast": {
+"intelligence": 94,
+"strength": 48,
+"speed": 38,
+"durability": 60,
+"power": 43,
+"combat": 85
+},
+"iceman": {
+"intelligence": 63,
+"strength": 32,
+"speed": 53,
+"durability": 100,
+"power": 100,
+"combat": 64
+},
+"nightcrawler": {
+"intelligence": 50,
+"strength": 10,
+"speed": 47,
+"durability": 14,
+"power": 76,
+"combat": 80
+},
+"colossus": {
+"intelligence": 63,
+"strength": 83,
+"speed": 33,
+"durability": 100,
+"power": 45,
+"combat": 80
+},
+"shadowcat": {
+"intelligence": 88,
+"strength": 8,
+"speed": 21,
+"durability": 25,
+"power": 69,
+"combat": 70
+},
+"rogue": {
+"intelligence": 75,
+"strength": 10,
+"speed": 12,
+"durability": 28,
+"power": 80,
+"combat": 80
+},
+"gambit": {
+"intelligence": 63,
+"strength": 10,
+"speed": 23,
+"durability": 28,
+"power": 55,
+"combat": 84
+},
+"psylocke": {
+"intelligence": 63,
+"strength": 33,
+"speed": 25,
+"durability": 40,
+"power": 100,
+"combat": 90
+},
+"captain-britain": {
+"intelligence": 75,
+"strength": 77,
+"speed": 50,
+"durability": 60,
+"power": 31,
+"combat": 80
+},
+"emma-frost": {
+"intelligence": 75,
+"strength": 63,
+"speed": 35,
+"durability": 90,
+"power": 100,
+"combat": 42
+},
+"havok": {
+"intelligence": 63,
+"strength": 10,
+"speed": 25,
+"durability": 60,
+"power": 71,
+"combat": 45
+},
+"polaris": {
+"intelligence": 63,
+"strength": 73,
+"speed": 42,
+"durability": 50,
+"power": 100,
+"combat": 45
+},
+"jubilee": {
+"intelligence": 56,
+"strength": 8,
+"speed": 22,
+"durability": 20,
+"power": 66,
+"combat": 90
+},
+"bishop": {
+"intelligence": 63,
+"strength": 14,
+"speed": 23,
+"durability": 75,
+"power": 100,
+"combat": 65
+},
+"cable": {
+"intelligence": 88,
+"strength": 48,
+"speed": 23,
+"durability": 56,
+"power": 100,
+"combat": 80
+},
+"hope-summers": {
+"intelligence": 63,
+"strength": 10,
+"speed": 12,
+"durability": 32,
+"power": 93,
+"combat": 75
+},
+"rachel-summers": {
+"intelligence": 63,
+"strength": 85,
+"speed": 47,
+"durability": 42,
+"power": 100,
+"combat": 80
+},
+"domino": {
+"intelligence": 63,
+"strength": 10,
+"speed": 27,
+"durability": 28,
+"power": 49,
+"combat": 74
+},
+"ajax": {
+"intelligence": 56,
+"strength": 48,
+"speed": 35,
+"durability": 80,
+"power": 34,
+"combat": 55
+},
+"x-23": {
+"intelligence": 75,
+"strength": 24,
+"speed": 42,
+"durability": 100,
+"power": 55,
+"combat": 95
+},
+"sabretooth": {
+"intelligence": 56,
+"strength": 48,
+"speed": 38,
+"durability": 90,
+"power": 50,
+"combat": 100
+},
+"lady-deathstrike": {
+"intelligence": 63,
+"strength": 28,
+"speed": 42,
+"durability": 85,
+"power": 48,
+"combat": 90
+},
+"mystique": {
+"intelligence": 75,
+"strength": 12,
+"speed": 23,
+"durability": 64,
+"power": 64,
+"combat": 74
+},
+"pyro": {
+"intelligence": 38,
+"strength": 10,
+"speed": 12,
+"durability": 14,
+"power": 54,
+"combat": 28
+},
+"blob": {
+"intelligence": 10,
+"strength": 83,
+"speed": 23,
+"durability": 95,
+"power": 28,
+"combat": 72
+},
+"toad": {
+"intelligence": 50,
+"strength": 34,
+"speed": 58,
+"durability": 56,
+"power": 70,
+"combat": 28
+},
+"juggernaut": {
+"intelligence": 44,
+"strength": 100,
+"speed": 42,
+"durability": 100,
+"power": 85,
+"combat": 70
+},
+"banshee": {
+"intelligence": 50,
+"strength": 10,
+"speed": 58,
+"durability": 40,
+"power": 63,
+"combat": 70
+},
+"apocalypse": {
+"intelligence": 100,
+"strength": 100,
+"speed": 33,
+"durability": 100,
+"power": 100,
+"combat": 60
+},
+"mister-sinister": {
+"intelligence": 100,
+"strength": 48,
+"speed": 46,
+"durability": 90,
+"power": 100,
+"combat": 50
+},
+"madelyne-pryor": {
+"intelligence": 75,
+"strength": 10,
+"speed": 23,
+"durability": 28,
+"power": 65,
+"combat": 56
+},
+"legion": {
+"intelligence": 50,
+"strength": 100,
+"speed": 42,
+"durability": 30,
+"power": 100,
+"combat": 75
+},
+"onslaught": {
+"intelligence": 88,
+"strength": 100,
+"speed": 33,
+"durability": 100,
+"power": 100,
+"combat": 55
+},
+"sebastian-shaw": {
+"intelligence": 63,
+"strength": 85,
+"speed": 12,
+"durability": 95,
+"power": 36,
+"combat": 56
+},
+"callisto": {
+"intelligence": 63,
+"strength": 53,
+"speed": 23,
+"durability": 42,
+"power": 52,
+"combat": 85
+},
+"sunspot": {
+"intelligence": 63,
+"strength": 63,
+"speed": 35,
+"durability": 25,
+"power": 90,
+"combat": 70
+},
+"cannonball": {
+"intelligence": 50,
+"strength": 28,
+"speed": 67,
+"durability": 99,
+"power": 94,
+"combat": 56
+},
+"wolfsbane": {
+"intelligence": 38,
+"strength": 16,
+"speed": 35,
+"durability": 42,
+"power": 26,
+"combat": 42
+},
+"forge": {
+"intelligence": 63,
+"strength": 10,
+"speed": 12,
+"durability": 28,
+"power": 25,
+"combat": 48
+},
+"multiple-man": {
+"intelligence": 63,
+"strength": 11,
+"speed": 23,
+"durability": 70,
+"power": 28,
+"combat": 62
+},
+"dazzler": {
+"intelligence": 63,
+"strength": 10,
+"speed": 33,
+"durability": 60,
+"power": 100,
+"combat": 55
+},
+"longshot": {
+"intelligence": 50,
+"strength": 10,
+"speed": 27,
+"durability": 10,
+"power": 71,
+"combat": 70
+},
+"firestar": {
+"intelligence": 50,
+"strength": 8,
+"speed": 54,
+"durability": 55,
+"power": 71,
+"combat": 32
+}
+}

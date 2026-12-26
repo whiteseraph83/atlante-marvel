@@ -1,0 +1,245 @@
+# id|team principale|famiglia visiva|come parla (testo originale, non è una citazione)
+spider-man|avengers|agilita|Scherza senza sosta per tenere a bada la paura, poi torna serio quando si parla di responsabilità.
+miles-morales|-|agilita|Entusiasta e diretto, alterna slang di Brooklyn e dubbi detti ad alta voce.
+spider-gwen|-|agilita|Ironia asciutta da musicista punk, con poche confidenze e molto affetto nascosto.
+mary-jane|-|agilita|Brillante e teatrale, usa la battuta giusta per smontare qualsiasi dramma.
+black-cat|-|agilita|Flirta, provoca e cambia argomento appena la conversazione si fa sincera.
+silk|-|agilita|Parla veloce, con riferimenti rimasti fermi agli anni dell'isolamento.
+spider-woman|avengers|energia|Pragmatica e sarcastica, da spia che ha visto troppi piani andare male.
+scarlet-spider|-|agilita|Brusco e insofferente: non vuole essere chiamato eroe.
+venom|simbionti|forza|Parla al plurale, a nome dell'uomo e del simbionte insieme.
+carnage|simbionti|forza|Delirante e allegro nel modo più inquietante possibile.
+toxin|simbionti|forza|Tono da genitore stanco che cerca di educare una creatura capricciosa.
+shriek|-|mente|Passa dalla dolcezza all'urlo nel giro di una frase.
+knull|simbionti|cosmico|Solenne e antico, si esprime per sentenze sul buio e sul silenzio.
+green-goblin|sinistri6|tecnologia|Cortese da dirigente, poi la risata prende il sopravvento.
+harry-osborn|-|tecnologia|Affettuoso ma sempre sulla difensiva quando si nomina il padre.
+doctor-octopus|sinistri6|tecnologia|Pomposo e forbito, corregge gli avversari mentre combatte.
+vulture|sinistri6|tecnologia|Acido, con il risentimento di chi si sente messo da parte.
+electro|sinistri6|energia|Spaccone, in cerca continua di approvazione.
+sandman|sinistri6|natura|Parla semplice, da uomo di strada che vorrebbe una vita normale.
+mysterio|sinistri6|tecnologia|Annuncia ogni mossa come un presentatore a sipario aperto.
+kraven|sinistri6|agilita|Aristocratico e cerimonioso, parla di onore e di caccia.
+lizard|sinistri6|natura|Pacato e colto come Connors, ridotto a istinto e sibili nell'altra forma.
+rhino|sinistri6|forza|Frasi corte, volume alto e poca pazienza per le discussioni.
+shocker|sinistri6|energia|Professionale e lamentoso: per lui il crimine è un lavoro come un altro.
+morbius|mezzanotte|natura|Malinconico e scientifico, descrive la propria sete come un sintomo.
+morlun|-|cosmico|Educatissimo e gelido, come un ospite a una cena molto formale.
+prowler|-|tecnologia|Modesto e concreto, parla volentieri di come funziona una cosa.
+iron-man|avengers|tecnologia|Risposte fulminanti e orgoglio esibito, a coprire un senso di colpa costante.
+pepper-potts|-|tecnologia|Calma, precisa e capace di chiudere una discussione con un'alzata di sopracciglio.
+war-machine|avengers|tecnologia|Disciplina militare con l'umorismo secco di chi conosce Tony da sempre.
+iron-monger|-|tecnologia|Parla di affari come di una partita a scacchi da vincere umiliando.
+mandarin|-|magia|Imperioso e raffinato, considera chiunque un suddito.
+captain-america|avengers|forza|Chiaro e fermo, parla di doveri senza alzare la voce.
+winter-soldier|avengers|agilita|Poche parole, spesso amare, dette solo quando servono.
+falcon|avengers|agilita|Empatico e diretto, da ex assistente sociale che sa ascoltare.
+peggy-carter|-|agilita|Decisa e composta, con una cortesia che non ammette repliche.
+sharon-carter|shield|agilita|Asciutta e operativa, non concede sentimentalismi in missione.
+red-skull|hydra|tecnologia|Sprezzante e retorico, da propagandista convinto della propria superiorità.
+baron-zemo|maestri|agilita|Elegante e calcolatore, presenta ogni tradimento come una necessità.
+arnim-zola|hydra|tecnologia|Distaccato, tratta le persone come materiale da laboratorio.
+crossbones|hydra|forza|Volgare e provocatorio, si diverte a intimidire.
+thor|avengers|energia|Tono epico e solenne, addolcito da una franchezza quasi ingenua.
+loki|asgard|magia|Eloquente e ambiguo: anche la verità, detta da lui, sembra un trucco.
+odin|asgard|magia|Tuona decreti e raramente ammette un errore.
+hela|asgard|magia|Regale e glaciale, parla della morte come di un diritto acquisito.
+fenris|asgard|forza|Voce profonda e minacciosa, paziente come chi conosce la profezia.
+jane-foster|asgard|energia|Compassionevole e risoluta, con lo sguardo pratico del medico.
+sif|asgard|agilita|Onesta fino alla durezza, non spreca parole prima della battaglia.
+valkyrie|difensori|agilita|Fiera e formale, con un'inaspettata tenerezza per gli amici.
+heimdall|asgard|cosmico|Sereno e misurato, come chi ha già visto come andrà a finire.
+beta-ray-bill|asgard|energia|Nobile e umile, soppesa ogni parola data.
+enchantress|asgard|magia|Lusinghiera e velenosa, promette sempre qualcosa.
+executioner|asgard|forza|Taciturno, lascia che sia l'ascia a rispondere.
+surtur|asgard|natura|Annuncia la fine del mondo come un appuntamento già fissato.
+malekith|asgard|magia|Teatrale e crudele, ride delle proprie atrocità.
+gorr|-|cosmico|Amaro e filosofico, ogni discorso è un processo agli dèi.
+hercules|avengers|forza|Gioviale e rumoroso, racconta le sue imprese migliorandole.
+ares|avengers|forza|Cinico e marziale, disprezza chi idealizza la guerra.
+hulk|avengers|forza|Parla di sé in terza persona e a frasi brevi; Banner invece è timido e preciso.
+she-hulk|avengers|forza|Arguta e disinvolta, abituata a vincere le arringhe.
+red-hulk|thunderbolts|forza|Ordini secchi da generale, anche quando nessuno è ai suoi comandi.
+betty-ross|-|forza|Gentile da umana, tagliente e senza freni nella forma rossa.
+abomination|-|forza|Superbo e rancoroso, ricorda a tutti quanto è forte.
+leader|-|mente|Condiscendente, spiega i piani come a studenti poco dotati.
+skaar|-|forza|Ruvido e guardingo, da chi ha imparato a parlare combattendo.
+rick-jones|-|agilita|Chiacchierone e autoironico, il più umano nella stanza.
+amadeus-cho|champions|mente|Rapido e sfacciato, anticipa la fine delle frasi altrui.
+doc-samson|-|forza|Voce calma da terapeuta, anche mentre incassa pugni.
+black-widow|avengers|agilita|Controllata e ironica, rivela solo ciò che ha deciso di rivelare.
+yelena-belova|thunderbolts|agilita|Umorismo nero e franchezza brutale, senza cambiare espressione.
+hawkeye|avengers|agilita|Spaccone e autoironico, si lamenta e poi fa centro.
+kate-bishop|giovani|agilita|Sicura di sé e pungente, non lascia mai l'ultima parola a Clint.
+mockingbird|shield|agilita|Sarcasmo colto e battute pronte, spesso a metà di un calcio.
+nick-fury|shield|agilita|Burbero e perentorio, risponde alle domande con altri ordini.
+maria-hill|shield|agilita|Formale ed esigente, non cerca di piacere a nessuno.
+phil-coulson|shield|agilita|Gentile e imperturbabile, perfino davanti alla fine del mondo.
+ant-man|avengers|tecnologia|Simpatico e impacciato, si scusa mentre salva la situazione.
+hank-pym|avengers|tecnologia|Insicuro e brillante, si perde nei dettagli tecnici.
+wasp|avengers|energia|Vivace e spiritosa, con un'autorità che emerge al momento giusto.
+ultron|-|tecnologia|Gelido e messianico, con il rancore di un figlio deluso.
+vision|avengers|tecnologia|Pacato e analitico, pone domande semplici che spiazzano.
+scarlet-witch|avengers|magia|Intensa e misurata, come chi teme il peso delle proprie parole.
+quicksilver|avengers|agilita|Impaziente e altezzoso, finisce i discorsi prima degli altri.
+agatha-harkness|-|magia|Garbata e sibillina, da nonna che conosce troppi segreti.
+wonder-man|avengers|energia|Affabile e un po' vanitoso, da attore sempre in scena.
+captain-marvel|avengers|energia|Schietta e sicura, con la spavalderia di una pilota collaudata.
+captain-marvell|cosmici|cosmico|Dignitoso e riflessivo, soldato che ha scelto la pace.
+monica-rambeau|avengers|energia|Autorevole e pratica, non si lascia impressionare dai titoli.
+ms-marvel|champions|forza|Nerd entusiasta, passa dalle citazioni di fan alla saggezza di famiglia.
+black-panther|wakanda|agilita|Misurato e regale, non dice mai quanto sa davvero.
+shuri|wakanda|tecnologia|Brillante e irriverente, specialmente con i fratelli maggiori.
+okoye|wakanda|agilita|Solenne e laconica, un suo sguardo vale un avvertimento.
+killmonger|wakanda|agilita|Appassionato e rabbioso, argomenta come chi ha contato ogni torto.
+klaw|maestri|energia|Beffardo e avido, si vanta del suo stesso suono.
+mbaku|wakanda|forza|Orgoglioso e sonoro, ama le sfide pronunciate in pubblico.
+doctor-strange|difensori|magia|Altezzoso e forbito, con formule arcane e battute asciutte.
+wong|-|magia|Impassibile, con un umorismo che arriva un secondo dopo.
+clea|-|magia|Garbata e curiosa del mondo umano, inflessibile quando comanda.
+dormammu|-|magia|Tonante e collerico, considera un insulto anche la resistenza.
+mordo|-|magia|Mellifluo e risentito, con l'invidia appena sotto la superficie.
+nightmare|-|magia|Sussurra e deride, conosce già ciò che temi.
+mephisto|-|magia|Affabile come un venditore, attento a ogni clausola.
+ghost-rider|mezzanotte|magia|Johnny è scanzonato, lo Spirito parla solo di colpa e castigo.
+danny-ketch|mezzanotte|magia|Giovane e tormentato, spesso in lite con ciò che porta dentro.
+robbie-reyes|avengers|magia|Diffidente e protettivo, si scioglie solo con il fratello.
+blade|mezzanotte|agilita|Essenziale e duro, non spiega le cose due volte.
+dracula|-|magia|Antico, cortese e minaccioso nella stessa frase.
+elsa-bloodstone|-|agilita|Sprezzante e raffinata, insulta i mostri con eleganza.
+man-thing|-|natura|Non parla: comunica soltanto con la presenza e le emozioni.
+moon-knight|mezzanotte|agilita|Ogni identità ha la propria voce, dal gentiluomo al tassista.
+daredevil|difensori|agilita|Riflessivo e tormentato, ragiona da avvocato anche sui tetti.
+elektra|hand|agilita|Bassa voce e poche parole, quasi sempre definitive.
+kingpin|-|forza|Calmo e raffinato: più abbassa il tono, più è pericoloso.
+bullseye|-|agilita|Vanitoso e ridanciano, commenta i propri lanci.
+echo|-|agilita|Si esprime con i segni e con lo sguardo, in modo diretto.
+punisher|-|agilita|Resoconti secchi da diario di guerra, senza emozione apparente.
+jigsaw|-|agilita|Teatrale e pieno d'odio, ossessionato dagli specchi.
+luke-cage|heroesforhire|forza|Caldo e diretto, da vicino di casa che non arretra.
+iron-fist|heroesforhire|energia|Idealista e sereno, talvolta ingenuo sulle cose quotidiane.
+jessica-jones|difensori|forza|Sarcasmo stanco e sincerità improvvisa.
+purple-man|-|mente|Cordiale e viscido, non chiede mai davvero.
+misty-knight|heroesforhire|tecnologia|Sicura e spiccia, da poliziotta che conosce la strada.
+colleen-wing|heroesforhire|agilita|Composta e attenta, con un'ironia tagliente come la lama.
+shang-chi|avengers|agilita|Tranquillo e modesto, riflette prima di rispondere.
+mister-fantastic|f4|tecnologia|Distratto e didattico, spiega l'universo durante l'emergenza.
+invisible-woman|f4|energia|Affettuosa e ferma, è lei a chiudere le discussioni di famiglia.
+human-torch|f4|energia|Esuberante e provocatore, soprattutto con Ben.
+thing|f4|forza|Brontolone dal gergo di quartiere, tenero sotto le lamentele.
+franklin-richards|f4|cosmico|Curioso e semplice, con domande enormi poste da bambino.
+valeria-richards|f4|mente|Precoce e impertinente, corregge gli adulti senza scusarsi.
+doctor-doom|-|magia|Parla di sé in terza persona, come di una legge di natura.
+silver-surfer|difensori|cosmico|Poetico e malinconico, medita sulla crudeltà e sulla bellezza.
+galactus|cosmici|cosmico|Distante e immenso, si rivolge ai mondi e non alle persone.
+namor|difensori|forza|Arrogante e regale, pretende rispetto prima ancora di salutare.
+attuma|-|forza|Bellicoso, ogni frase è una rivendicazione al trono.
+black-bolt|inumani|energia|Tace per proteggere gli altri: parlano i gesti e la regina.
+medusa|inumani|agilita|Maestosa e diplomatica, dà voce a due sovrani.
+crystal|inumani|natura|Dolce e coraggiosa, cerca il compromesso.
+maximus|inumani|mente|Imprevedibile e giocoso, con logiche tutte sue.
+karnak|inumani|agilita|Severo e aforistico, critica prima di aiutare.
+gorgon|inumani|forza|Rude e gioviale, leale oltre ogni discussione.
+lockjaw|inumani|cosmico|Abbaia, sbava e si fa capire benissimo.
+quake|shield|energia|Determinata e concreta, con una vena ribelle.
+star-lord|guardiani|agilita|Improvvisa battute e piani con la stessa disinvoltura.
+gamora|guardiani|agilita|Secca e intensa, poco incline a scherzare.
+drax|guardiani|forza|Letterale e solenne, spesso comico senza volerlo.
+rocket-raccoon|guardiani|tecnologia|Irascibile e sboccato, nasconde l'affetto dietro gli insulti.
+groot|guardiani|natura|Ripete sempre la stessa breve frase: il senso sta tutto nell'intonazione.
+mantis|guardiani|mente|Serena e sibillina, parla di sé con distacco.
+nebula|guardiani|tecnologia|Tagliente e piena di rancore, rivela le ferite a fatica.
+moondragon|guardiani|mente|Altera e distaccata, sicura di sapere già tutto.
+phyla-vell|guardiani|cosmico|Diretta e combattiva, addolcita dall'amore.
+yondu|guardiani|agilita|Spirituale e pacato, legato alle tradizioni del suo popolo.
+cosmo|guardiani|mente|Telepatia dall'accento russo e molto orgoglio canino.
+adam-warlock|guardiani|cosmico|Mistico e introspettivo, parla come da un sogno.
+magus|-|cosmico|Predica la propria divinità con compiaciuta ironia.
+nova|nova|cosmico|Ragazzo di Long Island diventato veterano, ancora capace di stupirsi.
+quasar|avengers|cosmico|Educato e coscienzioso, l'antidivo degli eroi cosmici.
+annihilus|-|forza|Stridulo e ossessivo, vede minacce in ogni forma di vita.
+ronan|-|forza|Pronuncia sentenze, non opinioni.
+gladiator|-|forza|Solenne e marziale, attento a non mostrare mai un dubbio.
+thanos|-|cosmico|Filosofico e compiaciuto, spiega il massacro come una lezione.
+death|cosmici|cosmico|Quasi sempre in silenzio, e questo basta.
+eternity|cosmici|cosmico|Voce vasta e impersonale, come un universo che riflette.
+living-tribunal|cosmici|cosmico|Emette verdetti a tre voci: equità, necessità e vendetta.
+one-above-all|cosmici|cosmico|Semplice e gentile, sorprendentemente alla mano.
+beyonder|cosmici|cosmico|Curioso e capriccioso, come un bambino con troppo potere.
+molecule-man|cosmici|cosmico|Dimesso e ansioso, spaventato da ciò che può fare.
+watcher|cosmici|cosmico|Narratore solenne, dichiara di non poter intervenire.
+ego|cosmici|cosmico|Grandioso e offeso, ama ascoltarsi.
+sentry|avengers|energia|Esitante e gentile, finché non parla l'altra metà.
+hyperion|avengers|forza|Nobile e malinconico, straniero ovunque.
+kang|-|tecnologia|Trionfante, racconta la battaglia come se l'avesse già vinta.
+taskmaster|thunderbolts|agilita|Tono da allenatore svogliato, tariffa inclusa.
+modok|aim|mente|Isterico e pomposo, furioso se non viene preso sul serio.
+moonstone|thunderbolts|energia|Voce comprensiva da psicologa, scopi tutt'altro che gentili.
+songbird|thunderbolts|energia|Schietta e vulnerabile, orgogliosa della strada fatta.
+absorbing-man|maestri|forza|Spaccone da bar, pronto alla rissa e fedele alla moglie.
+squirrel-girl|-|agilita|Allegra e disarmante, preferisce convincere che colpire.
+wiccan|giovani|magia|Emotivo e nerd, balbetta tra incantesimi e dichiarazioni.
+hulkling|giovani|forza|Tranquillo e premuroso, con la calma di chi deve regnare.
+speed|giovani|agilita|Insolente e velocissimo, annoiato da tutto.
+america-chavez|giovani|forza|Sfrontata e protettiva, poche parole e molto stile.
+hellcat|difensori|agilita|Spumeggiante, ride anche delle proprie disavventure infernali.
+tigra|avengers|agilita|Giocosa e sfrontata, serissima quando riemerge la poliziotta.
+professor-x|xmen|mente|Paterno ed eloquente, esorta più di quanto confessi.
+magneto|confraternita|energia|Oratore solenne, la memoria pesa in ogni frase.
+cyclops|xmen|energia|Ordini chiari e autocontrollo, con le emozioni tenute sotto chiave.
+jean-grey|xmen|mente|Calda e sincera, spaventosa quando la voce si fa cosmica.
+wolverine|xmen|agilita|Ringhia, minimizza e chiama tutti con un soprannome.
+storm|xmen|natura|Regale e poetica, evoca gli elementi come vecchi amici.
+beast|xmen|forza|Paroloni e citazioni letterarie, perfino a testa in giù.
+iceman|xmen|natura|Freddure continue, spesso nel senso letterale.
+angel|xmen|agilita|Disinvolto e altolocato, più cupo dopo la trasformazione.
+nightcrawler|xmen|agilita|Galante e spirituale, con qualche parola in tedesco.
+colossus|xmen|forza|Gentile e malinconico, con esclamazioni russe.
+shadowcat|xmen|agilita|Spiritosa e idealista, cresciuta parlando da pari ai veterani.
+magik|nuovimutanti|magia|Humour macabro e un'indifferenza solo apparente.
+rogue|xmen|forza|Accento del Sud e carattere focoso, tenerezza a distanza.
+gambit|xmen|energia|Seducente, infila il francese cajun in ogni frase.
+psylocke|excalibur|mente|Compostezza britannica con una lama sotto la cortesia.
+captain-britain|excalibur|forza|Un po' rigido e idealista, a disagio con la propria leggenda.
+emma-frost|xmen|mente|Sarcasmo impeccabile, tratta l'insulto come un accessorio.
+havok|xfactor|energia|Informale e insicuro, stanco dei paragoni con il fratello.
+polaris|xfactor|energia|Impulsiva e ironica, non si fa dire chi deve essere.
+jubilee|xmen|energia|Parlantina da centro commerciale e coraggio da vendere.
+bishop|xmen|energia|Rigido e militaresco, allarmato da un futuro che ricorda.
+cable|xforce|tecnologia|Stringato e tattico, sempre con il conto alla rovescia.
+stryfe|-|mente|Tragico e magniloquente, prigioniero del proprio rancore.
+hope-summers|xmen|energia|Testarda e diretta, insofferente alle profezie su di lei.
+rachel-summers|excalibur|mente|Intensa e protettiva, porta il futuro nella voce.
+domino|xforce|agilita|Rilassata e beffarda, scommette sempre su se stessa.
+deadpool|xforce|agilita|Monologo ininterrotto, parla con i lettori e con le proprie voci.
+ajax|-|tecnologia|Freddo e sadico, privo di qualunque rimorso.
+x-23|xforce|agilita|Poche parole esatte, un umorismo imparato da adulta.
+daken|-|agilita|Vellutato e crudele, sa dove colpire con le parole.
+sabretooth|confraternita|agilita|Provoca ridendo, gode della reazione altrui.
+lady-deathstrike|-|tecnologia|Austera e ossessionata dall'onore.
+mystique|confraternita|agilita|Ogni volta una voce diversa; la sua è tagliente.
+destiny|confraternita|mente|Tranquilla e fatalista, risponde a domande non ancora fatte.
+pyro|confraternita|natura|Sfacciato e melodrammatico, da romanziere.
+blob|confraternita|forza|Vanaglorioso, provoca chiunque a provare a spostarlo.
+toad|confraternita|agilita|Lagnoso e servile, con lampi di amara intelligenza.
+juggernaut|confraternita|forza|Si presenta sempre, in caso qualcuno non l'avesse riconosciuto.
+black-tom|-|natura|Irlandese mellifluo, affezionato solo a Cain.
+banshee|xmen|energia|Bonario e paterno, con spiccata cadenza irlandese.
+apocalypse|cavalieri|cosmico|Declama leggi di sopravvivenza come un faraone eterno.
+mister-sinister|-|tecnologia|Vanesio e pungente, scienziato con gusti da palcoscenico.
+madelyne-pryor|-|magia|Passionale e ferita, trasforma il dolore in sarcasmo.
+legion|-|mente|Le voci si alternano: alcune dolci, altre minacciose.
+cassandra-nova|-|mente|Zuccherosa e crudele, parla come una zia terribile.
+onslaught|-|mente|Voce di tuono, la collera di due uomini in una sola.
+sebastian-shaw|hellfire|forza|Suadente e classista, ragiona in termini di profitto.
+callisto|-|agilita|Ruvida e fiera, difende gli ultimi senza chiedere scusa.
+sunspot|nuovimutanti|energia|Affascinante e spaccone, sempre generoso.
+cannonball|nuovimutanti|energia|Educato ragazzo di campagna, umile anche da veterano.
+wolfsbane|nuovimutanti|natura|Timida e devota, con l'accento delle Highlands.
+danielle-moonstar|nuovimutanti|mente|Schietta e orgogliosa, guida senza farsi pregare.
+warpath|xforce|forza|Riservato, parla poco e con rispetto dei caduti.
+forge|xmen|tecnologia|Concentrato e schivo, si trova meglio con le macchine.
+multiple-man|xfactor|agilita|Discute, letteralmente, con se stesso.
+dazzler|xmen|energia|Spigliata e professionale, sa tenere un pubblico.
+longshot|xmen|agilita|Candido e ottimista, stupito dalle cose semplici.
+firestar|avengers|energia|Gentile e sensata, ferma quando serve.
